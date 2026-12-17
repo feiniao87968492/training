@@ -10,4 +10,6 @@ __pycache__/
 *.fdb_latexmk
 *.synctex.gz
 results/*/*_layout_check.*
+results/*/layout_page_*.png
+/_tmp_q12_compile/
 .venv/

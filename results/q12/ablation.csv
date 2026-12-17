@@ -1,0 +1,10 @@
+candidate,decision_scope,n_train,n_validation,validation_r2,validation_rmse,validation_mae,winner_reason
+full,feature selection and regularization,371,122,0.280409874214156,1.8781096524892467,1.4655730833471299,
+aic_forward,feature selection and regularization,371,122,0.25982097097118184,1.9047883897850288,1.4687437642231282,
+bic_forward,feature selection and regularization,371,122,0.2878642001728927,1.8683565394963755,1.5023496738574942,Lowest fixed grouped-validation RMSE among the pre-specified OLS candidates; retained for inference after independent test evaluation.
+stepwise_aic,feature selection and regularization,371,122,0.2598209709711804,1.9047883897850306,1.4687437642231296,
+lasso_predictive_control,feature selection and regularization,371,122,0.2909054103200749,1.8643628179065685,1.4740824922449005,
+sqrt_citations,outcome transformation,371,122,-0.013486288943554525,2.228883072373557,1.6785386190699663,
+raw_citations,outcome transformation,371,122,-1.0624252145213595,3.1795631268634024,2.393108714107727,
+complete_case_parameters_compute,missingness and outcome robustness,189,54,0.48006805186615653,1.5610877216794812,1.296703549994885,
+positive_citations_only,missingness and outcome robustness,370,121,0.29145952757953775,1.7924648766735454,1.424022083130447,

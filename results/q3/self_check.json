@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "full_root_command": "python -B analysis/q3.py",
+  "full_rerun_exit_code": 0,
+  "deterministic_csv_hash_matches": {
+    "classification_metrics.csv": true,
+    "classification_odds_ratios.csv": true,
+    "clustering_profiles.csv": true,
+    "comparison_coefficients.csv": true,
+    "ablation.csv": true
+  },
+  "independent_compute_ratio_recalculation": "PASS: saved coefficients reproduce every saved fixed-scale contrast",
+  "ablation_candidates": {"classification_imbalance": 6, "cluster_geometry": 6, "compute_relationship": 7},
+  "model_fit_warning_count": 0,
+  "source_figure_preflight": {"fail": 0, "pass": 17, "warnings": 4, "warning_rationale": "Requested PNG at 300 dpi, MCM-specific width, no TIFF obligation; random generators resample actual observations only"},
+  "final_figure_pdf_audits": {
+    "q3_classification_pr": {"minimum_glyph_pt": 8.0, "collision_fail": 0, "collision_warn": 0, "png_visual_review": "PASS"},
+    "q3_cluster_profiles": {"minimum_glyph_pt": 8.0, "collision_fail": 0, "collision_warn": 0, "png_visual_review": "PASS"},
+    "q3_compute_ratio": {"minimum_glyph_pt": 8.0, "collision_fail": 0, "collision_warn": 0, "png_visual_review": "PASS"}
+  },
+  "panel_alignment": "Not applicable: every quantitative figure has one plot panel",
+  "manuscript": {
+    "source": "paper/q3.tex",
+    "compile_from": "repository root",
+    "layout_command": "pdflatex -interaction=nonstopmode -halt-on-error -output-directory=results/q3 results/q3/q3_layout_check.tex",
+    "layout": "11-point letterpaper article, one-inch margins",
+    "pages": 4,
+    "undefined_references": 0,
+    "overfull_boxes": 0,
+    "first_and_final_page_visual_review": "PASS",
+    "main_document_owner": "coordinator; not modified by Q3 worker"
+  }
+}

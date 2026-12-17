@@ -1,0 +1,6 @@
+method,selected_terms,n_terms,train_aic,train_bic
+full,year; parameters; compute; frontier; finetune; domain; organization; openness,8,1596.1370925584504,1737.120366812318
+aic_forward,year; openness; domain; frontier; finetune,5,1586.2888296623769,1668.529072977133
+bic_forward,year; openness; frontier,3,1615.9785435030735,1635.5595538161108
+stepwise_aic,year; frontier; finetune; domain; openness,5,1586.2888296623769,1668.529072977133
+lasso_predictive_control,is_frontier_numeric; is_finetune_numeric; primary_domain_filled_Biology; primary_domain_filled_Image generation; primary_domain_filled_Language; primary_domain_filled_Multimodal; primary_domain_filled_Other; primary_domain_filled_Recommendation; primary_domain_filled_Video; primary_domain_filled_Vision; organization_type_filled_Academia; Government; organization_type_filled_Academia; Research collective; organization_type_filled_Industry; organization_type_filled_Unknown; openness_Open weights; openness_Unknown,16,,

@@ -1,0 +1,59 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=.84in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,siunitx,graphicx,float,placeins,subcaption,fancyhdr}
+\usepackage{xcolor}
+\definecolor{deepteal}{HTML}{095C5B}
+\usepackage[colorlinks=true,linkcolor=deepteal,citecolor=deepteal,urlcolor=deepteal]{hyperref}
+\hypersetup{pdftitle={What the Record Reveals: Scale and Influence in Notable AI Models},pdfauthor={2027 MCM Training, Problem C}}
+\captionsetup{font=small,labelfont=bf}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 2027 MCM Training \enspace / \enspace Problem C}\fancyhead[R]{\small Scale and disclosure}\fancyfoot[C]{\thepage}
+\setlength{\parindent}{1em}\setlength{\parskip}{2.5pt}
+\setcounter{tocdepth}{2}\setcounter{secnumdepth}{2}
+\emergencystretch=2em
+\begin{document}
+\thispagestyle{empty}
+\noindent{\sffamily\bfseries\color{deepteal}2027 MCM TRAINING\hfill PROBLEM C}\par\noindent\rule{\linewidth}{1pt}
+\begin{center}\vspace{.4cm}{\LARGE\bfseries What the Record Reveals}\par\smallskip
+{\large Scale, disclosure and influence in notable AI models}\par\vspace{.25cm}
+{\sffamily\bfseries Summary Sheet}\end{center}
+\input{paper/summary.tex}
+\clearpage\tableofcontents
+\clearpage\section{Question and measurement framework}
+A purchasing office and a research assessment panel can read the same record in different ways. The former wants a scale forecast; the latter wants to know whether an influential paper or an open release indicates better science. Neither question can be answered by a ranking of the largest models alone. We track three distinct quantities: a recorded attribute of a model, the probability that the attribute is reported, and a future statistic of the reported cohort.
+
+The contest snapshot and dictionary \cite{snapshot} define the unit as one named notable-model record. The observation window ends on 10 November 2026. ``Global'' describes the geographic scope of the curated list, not a sampling frame for all AI systems. Inclusion can reflect citation, use, cost, performance or historic significance; inference is conditional on this selection. In particular, a citation regression here does not identify the citation return to building a larger model. Distinct records can refer to the same source paper. We accordingly separate explanatory fits from held-out assessment \cite{esl} and compare forecasting rules in time order \cite{forecasting}.
+
+\begin{table}[htbp]\centering\small
+\caption{Quantities that must not be interchanged across tasks.}\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+Symbol or label & Operational meaning in this paper\\\midrule
+$P,C,K$ & Total parameters (count), training compute (FLOP), and training compute cost (constant 2023 USD). Scale comparisons use positive reported values; $K$ is not total project expenditure.\\
+$Y$ & Citation count in the supplied snapshot. Zero is observed; a blank is not zero. Regression uses $\ln(1+Y)$.\\
+$W,F$ & $W$ is weight availability (open, closed, unknown). $F$ is the supplied frontier label. Neither variable is a license or a direct performance measurement.\\
+$t,T$ & $t$ is release year; post-2015 means 2016 onward. $T$ is an estimate of processed training tokens only in an identified dense Transformer cohort.\\\bottomrule
+\end{tabularx}\end{table}
+\input{paper/q12.tex}
+\FloatBarrier\input{paper/q3.tex}
+\FloatBarrier\input{paper/q4.tex}
+\FloatBarrier\section{What transfers to a decision?}
+The open-weight citation contrast and the open-weight compute contrast answer different questions. The first compares a bibliometric outcome in models with recorded citations. The second matches reported parameter scale, year, domain and institution type before comparing compute. A positive citation association can coexist with no demonstrated compute saving. Inferring cheaper training from wider scholarly reach would confuse these two comparisons. Neither estimates what would happen to a given model if its creator changed its release policy.
+
+Time creates a second distinction. More recent work has had less time to acquire citations; the snapshot does not supply a citation trajectory at a common age. At the same time, recent model metadata recognize historical frontier labels less reliably when assessed forward rather than in mixed-year family folds. A committee can use these results to decide which cases deserve scrutiny, but not to rank recent projects automatically against older ones. A future data collection with fixed-age citation counts and dated disclosure revisions would directly address both limitations.
+
+Finally, a median-model compute forecast cannot be multiplied by the number of all known releases to obtain total demand. The training-compute distribution is skewed, disclosure is selective, and the annual record is not exhaustive. For procurement the immediate implication is operational: watch the count of measured jobs and realized utilization alongside the scale trend. For science policy it is evidential: improving disclosure can change the reported trend even if no underlying training run changes.
+\input{paper/memo.tex}
+\clearpage\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{9}
+\bibitem{snapshot} 2027 MCM Training Model 2. \textit{Problem C: Expansion of Scale, Influence, and Technological Evolution of Global AI Models}. Supplied 1,102-record snapshot and data dictionary, based on Epoch AI's \href{https://epoch.ai/data/ai-models}{Notable AI Models database}. Analyses use the contest files, not live data.
+\bibitem{kaplan} J. Kaplan et al. \textit{Scaling Laws for Neural Language Models}. 2020. \href{https://arxiv.org/abs/2001.08361}{arXiv:2001.08361}.
+\bibitem{hoffmann} J. Hoffmann et al. \textit{Training Compute-Optimal Large Language Models}. NeurIPS, 2022. \href{https://arxiv.org/abs/2203.15556}{arXiv:2203.15556}.
+\bibitem{llama} A. Dubey et al. \textit{The Llama 3 Herd of Models}. 2024. \href{https://arxiv.org/abs/2407.21783}{arXiv:2407.21783}.
+\bibitem{esl} T. Hastie, R. Tibshirani, and J. Friedman. \textit{The Elements of Statistical Learning}, 2nd ed. Springer, 2009.
+\bibitem{forecasting} R. Hyndman and G. Athanasopoulos. \textit{Forecasting: Principles and Practice}, 3rd ed. OTexts, 2021. \url{https://otexts.com/fpp3/}.
+\end{thebibliography}
+\input{paper/fields.tex}
+\clearpage\section*{Report on AI use}\phantomsection\addcontentsline{toc}{section}{Report on AI use}
+OpenAI Codex was used in three coordinated sessions to inspect the problem and dictionary, implement and execute the statistical analyses, compare alternative models, write and revise the English text, and check the compiled document against the supplied tasks. The coordinator assigned separate data/influence and classification/clustering tasks, reviewed their outputs, and integrated the forecasting and policy analysis. Numerical results were calculated from the supplied CSV, not taken from language-model recollection or generated examples. The repository contains source code, model comparisons, result tables and figure data so readers can independently check the reported findings.
+\end{document}

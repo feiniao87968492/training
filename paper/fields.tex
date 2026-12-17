@@ -1,0 +1,40 @@
+\clearpage\section*{Appendix: disclosure across all 62 fields}
+\phantomsection\addcontentsline{toc}{section}{Appendix: field-level disclosure}
+Counts refer to missing entries out of 1,102 records per original field. A field and its supplied log transform are separate dictionary columns, not independent measurements. Across the 62 fields the median record lacks 21 values (interquartile range 15--26; range 4--32). Deleting rows with any missing value would delete the entire dataset. Twenty columns have no missing entries, including several derived flags; a populated flag is not evidence that its underlying quantity was measured.
+
+\newcommand{\fieldid}[1]{{\ttfamily\detokenize{#1}}}
+\begin{center}\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{\hspace{1em}}lrr@{}}\toprule
+Original field & Missing & \% & Original field & Missing & \%\\\midrule
+\fieldid{hardware_utilization_hfu} & 1086 & 98.5 & \fieldid{confidence} & 75 & 6.8\\
+\fieldid{training_compute_cost_cloud_usd} & 1077 & 97.7 & \fieldid{reference_title} & 23 & 2.1\\
+\fieldid{training_compute_cost_upfront_usd} & 1069 & 97.0 & \fieldid{countries} & 20 & 1.8\\
+\fieldid{hardware_utilization_mfu} & 1066 & 96.7 & \fieldid{organization_type} & 20 & 1.8\\
+\fieldid{finetune_compute_flop} & 1056 & 95.8 & \fieldid{primary_country} & 20 & 1.8\\
+\fieldid{batch_size} & 987 & 89.6 & \fieldid{organization} & 18 & 1.6\\
+\fieldid{base_model} & 958 & 86.9 & \fieldid{primary_organization} & 18 & 1.6\\
+\fieldid{training_compute_cost_2023_usd} & 922 & 83.7 & \fieldid{tasks} & 6 & 0.5\\
+\fieldid{training_power_draw_w} & 880 & 79.9 & \fieldid{link} & 5 & 0.5\\
+\fieldid{active_parameters} & 867 & 78.7 & \fieldid{domains} & 3 & 0.3\\
+\fieldid{training_time_hours} & 856 & 77.7 & \fieldid{primary_domain} & 3 & 0.3\\
+\fieldid{hardware_quantity} & 845 & 76.7 & \fieldid{domain_biology} & 0 & 0.0\\
+\fieldid{numerical_format} & 844 & 76.6 & \fieldid{domain_games} & 0 & 0.0\\
+\fieldid{epochs} & 838 & 76.0 & \fieldid{domain_image_generation} & 0 & 0.0\\
+\fieldid{inference_code_accessibility} & 815 & 74.0 & \fieldid{domain_language} & 0 & 0.0\\
+\fieldid{hardware_acquisition_cost_usd} & 750 & 68.1 & \fieldid{domain_multimodal} & 0 & 0.0\\
+\fieldid{training_hardware} & 732 & 66.4 & \fieldid{domain_robotics} & 0 & 0.0\\
+\fieldid{implied_training_tokens} & 621 & 56.4 & \fieldid{domain_speech} & 0 & 0.0\\
+\fieldid{log10_implied_training_tokens} & 621 & 56.4 & \fieldid{domain_vision} & 0 & 0.0\\
+\fieldid{log10_training_compute_flop} & 556 & 50.5 & \fieldid{has_academia} & 0 & 0.0\\
+\fieldid{training_compute_flop} & 556 & 50.5 & \fieldid{has_industry} & 0 & 0.0\\
+\fieldid{citations} & 478 & 43.4 & \fieldid{is_finetune} & 0 & 0.0\\
+\fieldid{training_dataset} & 470 & 42.6 & \fieldid{is_frontier_model} & 0 & 0.0\\
+\fieldid{log10_training_dataset_size} & 432 & 39.2 & \fieldid{is_multinational} & 0 & 0.0\\
+\fieldid{training_dataset_size} & 432 & 39.2 & \fieldid{model} & 0 & 0.0\\
+\fieldid{training_code_accessibility} & 400 & 36.3 & \fieldid{n_domains} & 0 & 0.0\\
+\fieldid{log10_parameters} & 368 & 33.4 & \fieldid{n_organizations} & 0 & 0.0\\
+\fieldid{parameters} & 368 & 33.4 & \fieldid{n_tasks} & 0 & 0.0\\
+\fieldid{is_open_weights} & 254 & 23.0 & \fieldid{notability_criteria} & 0 & 0.0\\
+\fieldid{open_model_weights} & 254 & 23.0 & \fieldid{publication_date} & 0 & 0.0\\
+\fieldid{model_accessibility} & 251 & 22.8 & \fieldid{publication_year} & 0 & 0.0\\\bottomrule
+\end{tabular}\end{center}

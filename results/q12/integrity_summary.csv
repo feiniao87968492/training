@@ -1,0 +1,2 @@
+n_rows,invalid_or_unparsed_dates,year_mismatch,date_min,date_max,duplicate_model_keys,duplicate_full_rows
+1102,0,0,1950-07-02,2026-11-10,0,0

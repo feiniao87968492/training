@@ -1,0 +1,19 @@
+organization_type_filled,count,share
+Industry,638,0.5789473684210527
+Academia,243,0.22050816696914702
+Industry; Academia,85,0.07713248638838476
+Academia; Industry,82,0.07441016333938294
+Unknown,20,0.018148820326678767
+Academia; Research collective,6,0.0054446460980036296
+Research collective,5,0.004537205081669692
+Government,4,0.003629764065335753
+Industry; Government,4,0.003629764065335753
+Academia; Government,3,0.0027223230490018148
+Research collective; Academia,2,0.0018148820326678765
+Academia; Research collective; Industry,2,0.0018148820326678765
+Academia; Industry; Government,2,0.0018148820326678765
+Industry; Research collective,2,0.0018148820326678765
+Industry; Academia; Government; Research collective,1,0.0009074410163339383
+Research collective; Academia; Industry,1,0.0009074410163339383
+Industry; Government; Academia,1,0.0009074410163339383
+Research collective; Industry,1,0.0009074410163339383

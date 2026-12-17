@@ -1,0 +1,8 @@
+{
+  "figure": "fig3_domain_organization",
+  "description": "Top ten primary domains and organization-type categories.",
+  "interpretation": "Language and vision dominate the included models, and industry-affiliated organizations are most frequent.",
+  "source": "notable_ai_models(1950-2026).csv",
+  "rows": 20,
+  "generated_by": "analysis/q12.py"
+}

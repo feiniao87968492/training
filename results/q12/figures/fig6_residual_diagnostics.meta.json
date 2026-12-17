@@ -1,0 +1,8 @@
+{
+  "figure": "fig6_residual_diagnostics",
+  "description": "Residual-versus-fitted and normal Q--Q diagnostics for the refitted selected OLS model.",
+  "interpretation": "The Breusch--Pagan test does not reject homoscedasticity at the five-percent level, while the Q--Q panel records remaining departures from normal residuals.",
+  "source": "notable_ai_models(1950-2026).csv",
+  "rows": 493,
+  "generated_by": "analysis/q12.py"
+}

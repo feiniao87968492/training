@@ -1,0 +1,155 @@
+\section{Data Preprocessing and Exploratory Analysis}
+
+\subsection{Data scope and integrity}
+
+The supplied table contains 1,102 rows and 62 original fields. Each row represents one notable AI model. Publication dates range from July 2, 1950 to November 10, 2026, and all dates parse successfully within the stated range. The model name is a unique key for all 1,102 rows. No duplicate full rows or duplicate model keys are present. The analysis therefore keeps one row per listed model and uses the data dictionary as the field-level source of truth.
+
+The citation field is observed for 624 models and is zero for three of them. Missing citations are retained as missing because a missing citation record does not imply zero influence. For the observed citation sample, 31 citation-link groups contain repeated links and cover 67 rows, which corresponds to 36 extra rows beyond the first row in each repeated-link group. The grouped split described in the citation model section keeps these linked rows in the same partition.
+
+\subsection{Missingness and anomaly checks}
+
+The missingness panel in Figure~\ref{fig:q12-missing-time} shows that missingness is concentrated in operational training fields. Hardware utilization, cloud cost, upfront cost, and fine-tuning compute have missing rates above 95\%. Parameters are missing for 33.4\% of all models, training compute for 50.5\%, and citations for 43.4\%. The row-wise distribution and all field-level counts are exported in \texttt{results/q12/missingness\_by\_field.csv} and \texttt{results/q12/missingness\_by\_row.csv}.
+
+For each original field, we tested association between its missingness indicator and publication year using Spearman correlation. We used chi-square tests for organization type and openness. A five-percent threshold was used as a screening rule. Missingness in the core fields is related to publication year and openness. Parameter missingness is also related to organization type. Citation missingness is strongly related to all three screening variables. These results reject a blanket missing-completely-at-random assumption. They are consistent with selective disclosure and historical recording differences, so the analysis uses missingness indicators and reports complete-case sensitivity results. The tests are association screens and do not establish a causal missing-data mechanism.
+
+Positive numeric scale fields are inspected on the $\log_{10}$ scale. The outlier rule is the $1.5$ IQR fence applied after the log transformation. This flags 19 parameter observations, 19 training-compute observations, 11 implied-token observations, 3 dataset-size observations, and 2 citation observations. The flagged points are retained because they represent plausible historical or frontier-scale observations rather than transcription errors. Date validity, duplicate checks, and outlier records are exported in \texttt{results/q12/integrity\_summary.csv} and \texttt{results/q12/log\_scale\_outliers.csv}.
+
+\subsection{Core indicator handling}
+
+Parameters and training compute are positive scale variables with several orders of magnitude of variation. We transform observed positive values using $\log_{10}$. Missing values are imputed with a median learned from the training partition, first within the pair formed by the pre-2016 or post-2015 era and primary domain, then within era, and finally globally. A missingness indicator is included for each imputed scale. This preserves the distinction between an observed small value and an undisclosed value.
+
+The response is $y_i=\log(1+c_i)$, where $c_i$ is citations. This transformation preserves the three zero citations and reduces the influence of the highly right-skewed raw count. Missing citations are excluded from model fitting. Openness is coded as Open weights, Closed weights, or Unknown. Unknown is a separate category and is never recoded as closed. The same principle is used for categorical fields with missing values.
+
+The processing choices were compared in a fixed ablation table before the final refit. The candidates included full OLS, forward AIC, forward BIC, stepwise AIC, Lasso predictive control, raw citations, square-root citations, complete cases for parameters and compute, and positive citations only. All predictive comparisons used the same grouped training and validation partitions. The ablation table is saved as \texttt{results/q12/ablation.csv}. The BIC OLS specification had the lowest validation RMSE among the OLS candidates, while Lasso had a slightly lower predictive RMSE but did not provide the same coefficient-level model interpretation. The BIC specification was therefore retained for inference.
+
+\subsection{Descriptive statistics}
+
+Table~\ref{tab:q12-descriptive} reports descriptive values on the scale used for analysis. Publication year is summarized in its original units. Parameters, training compute, and training cost are summarized on the positive $\log_{10}$ scale. Citations are summarized as $\log(1+c)$. A logarithmic scale is appropriate because the scale variables span many orders of magnitude and because ratios are more interpretable than absolute differences for model size and compute.
+
+\begin{table}[H]
+\centering
+\caption{Descriptive statistics on the analysis scale}
+\label{tab:q12-descriptive}
+\small
+\begin{tabularx}{\linewidth}{lrrrrrr}
+\toprule
+Variable & $n$ & Mean & Median & $Q_{25}$ & $Q_{75}$ & Skewness\\
+\midrule
+Publication year & 1102 & 2017.61 & 2021.00 & 2016.00 & 2024.00 & -3.11\\
+$\log_{10}$(parameters) & 734 & 8.67 & 8.80 & 7.53 & 10.47 & -0.73\\
+$\log_{10}$(training FLOP) & 546 & 20.18 & 21.24 & 17.87 & 23.52 & -1.24\\
+$\log_{10}$(training cost) & 180 & 4.50 & 4.62 & 3.39 & 5.52 & -0.03\\
+$\log(1+\text{citations})$ & 624 & 7.07 & 6.98 & 5.50 & 8.99 & -0.30\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Language models are the largest primary-domain group with 475 rows, followed by vision with 228 and multimodal models with 87. The openness distribution is 498 closed-weight models, 350 open-weight models, and 254 models with unknown openness. Industry-affiliated organizations account for 819 rows when the Boolean industry indicator is used, while academia is present in 428 rows.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{results/q12/figures/fig1_missingness.png}
+\includegraphics[width=0.49\linewidth]{results/q12/figures/fig2_time_trends.png}
+\caption{Missingness rates and annual coverage with observed scale trends.}
+\label{fig:q12-missing-time}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{results/q12/figures/fig3_domain_organization.png}
+\includegraphics[width=0.49\linewidth]{results/q12/figures/fig4_scale_scatter.png}
+\caption{Domain and organization composition together with the log-scale relationship between parameters and compute.}
+\label{fig:q12-composition-scale}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\linewidth]{results/q12/figures/fig5_citations_openness.png}
+\caption{Observed citation distributions by openness classification.}
+\label{fig:q12-citations}
+\end{figure}
+
+The time plot shows rising annual record counts and increasing reported scale in the modern period. The scale scatter spans many orders of magnitude and is sparse because parameters and compute are selectively disclosed. Among the 481 models with both positive scale observations, the Pearson correlation between log parameters and log training compute is 0.922. The composition plot confirms that the data are concentrated in language and vision. The citation boxplot shows median raw citations of 911 for open weights, 536 for closed weights, and 7,686.5 for Unknown openness. The last value is a disclosure and selection signal, and the wide within-group spread and the database's notable-model inclusion rule prevent citations from being treated as a complete influence measure.
+
+\section{Statistical Modeling of AI Model Influence}
+
+\subsection{Model specification and leakage-controlled validation}
+
+The candidate influence model uses
+\[
+y_i=\beta_0+\beta_y(y_i^{\mathrm{pub}}-2015)
+\ +\beta_p\log_{10}(P_i)
+\ +\beta_c\log_{10}(C_i)
+\ +\boldsymbol{\gamma}^{\mathsf T}\mathbf{D}_i
+\ +\boldsymbol{\delta}^{\mathsf T}\mathbf{O}_i
+\ +\beta_fF_i+\beta_tT_i+\varepsilon_i,
+\]
+where $P_i$ is parameter count, $C_i$ is training compute, $\mathbf{D}_i$ contains primary-domain indicators, $\mathbf{O}_i$ contains organization-type and openness indicators, $F_i$ marks frontier models, and $T_i$ marks fine-tuned models. The full candidate contains missingness indicators for the two imputed scale variables. The coefficient on a continuous variable is the change in $\log(1+\text{citations})$ for a one-unit increase in that predictor, conditional on the other terms. For a binary indicator, $\exp(\beta)$ is the multiplicative change in the conditional geometric mean of $1+\text{citations}$, so $\exp(\beta)-1$ is its proportional change. It should not be read as a ratio of arithmetic expected citation counts.
+
+Because 36 extra citation rows belong to repeated links, random row splitting could place related records in different partitions. We therefore split by link group. The observed-citation sample contains 371 training rows from 352 link groups, 122 validation rows from 118 link groups, and 131 independent test rows from 118 link groups. Imputation statistics, categorical reference columns, and Lasso scaling are learned from the training partition. The validation partition is used to choose among pre-specified candidates. After the BIC OLS specification is frozen, it is refit on training plus validation data and evaluated once on the independent test partition.
+
+\begin{table}[H]
+\centering
+\caption{Pre-specified validation ablation}
+\label{tab:q12-ablation}
+\small
+\begin{tabularx}{\linewidth}{lrrrr}
+\toprule
+Candidate & $n_{\mathrm{train}}$ & $n_{\mathrm{val}}$ & $R^2_{\mathrm{val}}$ & RMSE$_{\mathrm{val}}$\\
+\midrule
+Full OLS & 371 & 122 & 0.280 & 1.878\\
+Forward AIC & 371 & 122 & 0.260 & 1.905\\
+Forward BIC & 371 & 122 & 0.288 & 1.868\\
+Stepwise AIC & 371 & 122 & 0.260 & 1.905\\
+Lasso predictive control & 371 & 122 & 0.291 & 1.864\\
+Square-root citations & 371 & 122 & -0.013 & 2.229\\
+Raw citations & 371 & 122 & -1.062 & 3.180\\
+Complete scale cases & 189 & 54 & 0.480 & 1.561\\
+Positive citations only & 370 & 121 & 0.291 & 1.792\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The complete-case result is optimistic because it uses a much smaller and more selected subset. The log1p transformation is strongly preferred to raw or square-root citations. Lasso retains frontier, fine-tuning, multiple domain indicators, organization categories, and openness indicators. Its slightly better validation RMSE is reported as a predictive comparison, while the BIC model is used for the interpretable coefficient analysis.
+
+\subsection{Variable selection and diagnostics}
+
+Forward AIC and stepwise AIC retain year, openness, domain, frontier status, and fine-tuning. Forward BIC retains only year, openness, and frontier status. Its validation RMSE is 1.868 compared with 1.878 for the full model. The BIC model is consequently refit with the grouped train-plus-validation sample. It has $R^2=0.225$ and adjusted $R^2=0.219$ in that refit. On the independent test set, it obtains $R^2=0.138$, RMSE $=2.107$, and MAE $=1.688$.
+
+The full model's VIF table is retained because it documents the selection decision. The largest VIF values are 31.5 for the language indicator and 22.8 for the vision indicator. The imputed log training-compute and log-parameter variables have VIF values of 4.78 and 4.12. After BIC removes the scale variables and the categorical blocks, the final model has a maximum VIF of 1.82. This reduction supports the use of the parsimonious BIC specification for interpretation. The complete VIF results are in \texttt{results/q12/full\_model\_vif.csv} and the final VIF results are in \texttt{results/q12/vif.csv}.
+
+\begin{table}[H]
+\centering
+\caption{Refitted BIC model coefficients}
+\label{tab:q12-coefficients}
+\small
+\begin{tabularx}{\linewidth}{lrrrr}
+\toprule
+Term & Coefficient & Std. error & $p$-value & Interpretation\\
+\midrule
+Year centered & 0.0175 & 0.0114 & 0.125 & Weak conditional time trend\\
+Open weights & 1.1992 & 0.2263 & $<0.001$ & $\exp(\beta)=3.32$\\
+Unknown openness & 2.6104 & 0.2699 & $<0.001$ & Missingness selection signal\\
+Frontier model & 1.5385 & 0.3010 & $<0.001$ & $\exp(\beta)=4.66$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Relative to closed-weight models, the open-weight coefficient corresponds to a 3.32-fold conditional geometric mean of citation-plus-one after conditioning on year and frontier status. The Unknown category has a larger coefficient, which is interpreted as a disclosure and selection signal rather than as an openness effect. Frontier status corresponds to a 4.66-fold conditional geometric mean of citation-plus-one. These effects are conditional associations within a selected notable-model database.
+
+The Breusch--Pagan test gives $F=1.067$ with $p=0.372$, so the five-percent test does not reject homoscedasticity for the refitted BIC model. Figure~\ref{fig:q12-residuals} provides the residual-versus-fitted and normal Q--Q diagnostics. The Q--Q plot records departures from normality in the tails, which is expected for a citation outcome with influential observations. The residual data and diagnostic figure are exported in \texttt{results/q12/residual\_data.csv} and \texttt{results/q12/figures/fig6\_residual\_diagnostics.csv}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{results/q12/figures/fig6_residual_diagnostics.png}
+\caption{Residual diagnostics for the refitted BIC model.}
+\label{fig:q12-residuals}
+\end{figure}
+
+\subsection{Post-2015 stability and interpretation}
+
+The post-2015 refit uses 374 observed-citation rows from the train-plus-validation partition. Its $R^2$ is 0.184 and adjusted $R^2$ is 0.175. In the complete full specification, the log-parameter and log-compute slopes are 0.032 and 0.036 over the full refit sample. They become 0.174 and 0.364 after 2015, respectively. Their wide uncertainty in the full specification and the high full-model VIF values make these scale slopes unstable when both variables and categorical indicators are included. The BIC model avoids presenting them as independently identified effects.
+
+The frontier coefficient in the BIC model changes from 1.538 in the full refit to 1.860 in the post-2015 refit. The open-weight coefficient changes from 1.199 to 1.383. The year coefficient is 0.0175 in the full refit and -0.141 in the post-2015 refit. These changes show that a single citation trend is not a stable measure of influence across eras. Citation counts should be complemented by usage, benchmark performance, downstream adoption, economic impact, and reproducibility indicators. The full-scale coefficient comparison is available in \texttt{results/q12/full\_model\_post2015\_coefficient\_stability.csv}.
+
+The influence model is descriptive and conditional. The database is curated by inclusion criteria rather than sampled as a census, many training quantities are estimates, and recent frontier models often have undisclosed parameters or compute. These limitations make the openness and frontier coefficients useful for comparison within the dataset, while limiting their interpretation as causal effects or universal measures of AI influence.

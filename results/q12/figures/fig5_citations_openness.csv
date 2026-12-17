@@ -1,0 +1,625 @@
+model,openness,citations,log1p_citations
+π0.5 (pi-0.5),Closed weights,337.0,5.823045895483019
+Pangu Ultra,Closed weights,16.0,2.833213344056216
+Kimi k1.5,Closed weights,913.0,6.81783057145415
+Eagle 2,Open weights,57.0,4.060443010546419
+Eurus-2-7B-PRIME,Open weights,333.0,5.811140992976701
+STORM-B/8,Open weights,38.0,3.6635616461296463
+Apollo 7B,Closed weights,75.0,4.330733340286331
+Infinity,Open weights,170.0,5.14166355650266
+CHAI-1,Open weights,0.0,0.0
+RDT-1B,Open weights,579.0,6.363028103540465
+GR-2,Closed weights,224.0,5.41610040220442
+Oryx 34B,Open weights,161.0,5.087596335232384
+LLaVA-OV-72B,Open weights,2428.0,7.795234929002173
+Cambrian-1-34B,Open weights,802.0,6.688354713946762
+OpenVLA,Open weights,2123.0,7.66105638236183
+ALLaM adapted 70B,Closed weights,69.0,4.248495242049359
+Octo-Base,Open weights,1244.0,7.126890808898808
+VILA1.5-13B,Open weights,827.0,6.71901315438526
+MM1-30B,Closed weights,266.0,5.58724865840025
+ManiGaussian,Open weights,129.0,4.867534450455582
+MegaScale (Production),Closed weights,302.0,5.713732805509369
+Aya,Open weights,368.0,5.910796644040527
+AlphaGeometry,Open weights,574.0,6.354370040797351
+CoRe,Closed weights,109.0,4.700480365792417
+nekomata-14b,Open weights,35.0,3.58351893845611
+Gemini Nano-1,Closed weights,633.0,6.452048954437226
+Gemini Nano-2,Closed weights,633.0,6.452048954437226
+CogAgent,Open weights,731.0,6.595780513961311
+FunSearch,Open weights,593.0,6.386879319362645
+VILA-13B,Open weights,827.0,6.71901315438526
+SeamlessM4T,Open weights,265.0,5.583496308781699
+Llama Guard,Open weights,987.0,6.895682697747868
+Gemini 1.0 Pro,Closed weights,633.0,6.452048954437226
+Gemini 1.0 Ultra,Closed weights,633.0,6.452048954437226
+Mamba-24M (SC09),Closed weights,7063.0,8.862766742283796
+Qwen-Audio-Chat,Open weights,743.0,6.612041034833092
+Volcano 13B,Open weights,103.0,4.6443908991413725
+MultiBand Diffusion,Open weights,43.0,3.784189633918261
+OmniVec,Closed weights,89.0,4.499809670330265
+CogVLM-17B,Open weights,794.0,6.678342114654332
+LLaVA 1.5,Open weights,5077.0,8.532672762264625
+BLUUMI,Open weights,70.0,4.2626798770413155
+RT-Trajectory,Closed weights,138.0,4.9344739331306915
+Skywork-13B,Open weights,129.0,4.867534450455582
+CODEFUSION (Python),Closed weights,57.0,4.060443010546419
+DALL·E 3,Closed weights,1448.0,7.278628942320682
+RT-2-X,Closed weights,951.0,6.858565034791365
+Ferret (13B),Open weights,524.0,6.263398262591624
+FinGPT-13B,Open weights,113.0,4.736198448394496
+CTM (CIFAR-10),Open weights,387.0,5.961005339623274
+AlphaMissense,Closed weights,1226.0,7.112327444710911
+Robot Parkour,Closed weights,274.0,5.616771097666572
+Falcon-180B,Open weights,691.0,6.539585955617669
+Swift,Closed weights,101.0,4.624972813284271
+Jais,Open weights,74.0,4.31748811353631
+Qwen-VL,Open weights,1998.0,7.6004023345004
+GGNN,Closed weights,43.0,3.784189633918261
+RT-2,Closed weights,3009.0,8.009695357742922
+AudioLM,Closed weights,917.0,6.822197390620491
+GPT3-2.7B (FlashAttention-2),Closed weights,2682.0,7.894690850425624
+Llama 2-70B,Open weights,16911.0,9.735778708110018
+Llama 2-7B,Open weights,16911.0,9.735778708110018
+xTrimoPGLM -100B,Closed weights,135.0,4.912654885736052
+Pangu-Weather,Open weights,197.0,5.288267030694535
+Stable Diffusion XL (SDXL),Open weights,4666.0,8.448271745949816
+HyenaDNA,Open weights,477.0,6.169610732491456
+GPT-4 (Jun 2023),Closed weights,24490.0,10.106060982105628
+MusicGen,Open weights,665.0,6.501289670540389
+PaLI-X,Closed weights,282.0,5.645446897643238
+Goat-7B,Open weights,107.0,4.68213122712422
+CodeT5+,Open weights,699.0,6.551080335043404
+ONE-PEACE,Open weights,160.0,5.081404364984463
+CoEdiT-xxl,Open weights,79.0,4.382026634673881
+InstructBLIP,Open weights,3418.0,8.137103389639302
+PaLM 2,Closed weights,1734.0,7.45876269238096
+ImageBind,Open weights,1515.0,7.323830566202317
+StarCoder,Open weights,1181.0,7.074963197966044
+Agile Soccer Robot,Closed weights,262.0,5.572154032177765
+LLaVA,Open weights,9391.0,9.147613542067878
+DINOv2,Open weights,8133.0,9.00380808646717
+Incoder-6.7B,Open weights,864.0,6.762729506931879
+Segment Anything Model,Open weights,13486.0,9.509481537516857
+BloombergGPT,Closed weights,1299.0,7.170119543449628
+VideoMAE V2,Open weights,664.0,6.499787040655854
+PanGu-Σ,Closed weights,78.0,4.3694478524670215
+Falcon-40B,Open weights,0.0,0.0
+GPT-4 (Mar 2023),Closed weights,24490.0,10.106060982105628
+LEP-AD,Closed weights,1.0,0.6931471805599453
+PaLM-E,Closed weights,2645.0,7.880804344674901
+AudioGen,Open weights,436.0,6.07993319509559
+DiT-XL/2,Open weights,5753.0,8.657650544111494
+LLaMA-65B,Open weights,19926.0,9.899830875032585
+BASIC-L + Lion,Closed weights,626.0,6.440946540632921
+ViT-22B,Closed weights,862.0,6.760414691083428
+Gen-1,Closed weights,734.0,6.5998704992128365
+BLIP-2 (Q-Former),Open weights,8019.0,8.98969370086056
+DDPM-IP (CelebA),Open weights,102.0,4.634728988229636
+MusicLM,Closed weights,671.0,6.51025834052315
+Ankh_large,Open weights,159.0,5.075173815233827
+Nucleotide Transformer,Open weights,22.0,3.1354942159291497
+DreamerV3,Closed weights,1073.0,6.97914527506881
+VALL-E,Closed weights,1180.0,7.074116816197362
+Hybrid H3-2.7B,Open weights,636.0,6.456769655572163
+CaLM,Closed weights,34.0,3.5553480614894135
+RT-1,Open weights,2174.0,7.684783943522785
+Vega v2,Closed weights,42.0,3.7612001156935624
+DeepNash,Closed weights,245.0,5.5053315359323625
+DiT-XL/2 + Discriminator Guidance,Closed weights,110.0,4.709530201312334
+Discriminator Guidance,Open weights,110.0,4.709530201312334
+CICERO,Open weights,459.0,6.131226489483141
+AR-LDM,Closed weights,86.0,4.465908118654584
+Fusion in Encoder,Closed weights,12.0,2.5649493574615367
+Galactica,Open weights,1017.0,6.925595197110468
+EVA-01,Open weights,982.0,6.890609120147166
+AltCLIP_M9,Open weights,113.0,4.736198448394496
+InternImage,Open weights,1087.0,6.992096427415888
+Mogrifier RLSTM (WT2),Closed weights,0.0,0.0
+mT0-13B,Open weights,242.0,5.493061443340548
+eDiff-I,Closed weights,1046.0,6.953684210870537
+EnCodec,Open weights,1151.0,7.049254841255837
+Flan-PaLM 540B,Closed weights,4129.0,8.326032685955079
+LMSI-Palm,Closed weights,851.0,6.747586526829315
+U-PaLM (540B),Closed weights,76.0,4.343805421853684
+Diplodocus,Open weights,65.0,4.189654742026425
+GenSLM,Open weights,114.0,4.74493212836325
+Phenaki,Closed weights,545.0,6.302618975744905
+DiffDock,Open weights,731.0,6.595780513961311
+Make-A-Video,Closed weights,2005.0,7.603897968521881
+Whisper,Open weights,7066.0,8.863191340690854
+PaLI,Closed weights,983.0,6.891625897052253
+BEIT-3,Open weights,721.0,6.582025138892826
+BlenderBot 3,Open weights,290.0,5.673323267171493
+GLM-130B,Open weights,1264.0,7.142827401161621
+AlexaTM 20B,Closed weights,90.0,4.51085950651685
+OmegaPLM,Closed weights,445.0,6.100318952020064
+ESM2-15B,Open weights,636.0,6.456769655572163
+BLOOM-176B,Open weights,2917.0,7.978653729082731
+NLLB,Open weights,1569.0,7.358830898342354
+CodeT5-large,Open weights,465.0,6.144185634125646
+Minerva (540B),Closed weights,1673.0,7.422971251049421
+ProGen2-xlarge,Open weights,507.0,6.230481447578482
+Parti,Closed weights,1476.0,7.29776828253138
+CoCa,Closed weights,1719.0,7.450079569807499
+MetaLM,Closed weights,110.0,4.709530201312334
+DITTO,Closed weights,109.0,4.700480365792417
+Diffusion-GAN,Open weights,327.0,5.793013608384144
+CogVideo,Open weights,1058.0,6.9650803456014065
+GPT-2 Medium (FlashAttention),Open weights,4295.0,8.3654396361887
+Tranception,Open weights,243.0,5.497168225293202
+Imagen,Closed weights,8259.0,9.019179866515024
+SimCSE,Open weights,4419.0,8.393894975071744
+Gato,Closed weights,1064.0,6.970730078143525
+UL2,Open weights,387.0,5.961005339623274
+DeBERTaV3large + KEAR,Closed weights,63.0,4.1588830833596715
+OPT-175B,Open weights,4716.0,8.458928283284262
+Flamingo,Closed weights,5793.0,8.664578178329295
+Sparse all-MLP,Closed weights,16.0,2.833213344056216
+Stable Diffusion (LDM-KL-8-G),Open weights,24523.0,10.107407508882579
+BERT-RBP,Open weights,68.0,4.23410650459726
+DALL·E 2,Closed weights,8200.0,9.012011377036412
+PaLM (540B),Closed weights,7999.0,8.987196820661973
+Chinchilla,Closed weights,3188.0,8.067462667010057
+"Segatron-XL large, M=384 + HCP",Closed weights,17.0,2.8903717578961645
+ViT-G (model soup),Open weights,1499.0,7.313220387090301
+MegaSyn,Closed weights,148.0,5.003946305945459
+Statement Curriculum Learning,Closed weights,161.0,5.087596335232384
+DeepNet,Closed weights,244.0,5.501258210544727
+PolyCoder,Open weights,860.0,6.7580945044277305
+ST-MoE,Closed weights,375.0,5.929589143389895
+LaMDA,Closed weights,1863.0,7.530479995245536
+ProteinBERT,Open weights,775.0,6.654152520183219
+GPT-NeoX-20B,Open weights,998.0,6.906754778648554
+RETRO-7B,Closed weights,1665.0,7.418180822726788
+AlphaCode,Closed weights,2162.0,7.679251425953058
+InstructGPT 1.3B,Closed weights,20786.0,9.94208307029549
+InstructGPT 175B,Closed weights,20786.0,9.94208307029549
+InstructGPT 6B,Closed weights,20786.0,9.94208307029549
+AbLang (heavy sequences),Open weights,176.0,5.176149732573829
+data2vec (language),Open weights,1021.0,6.92951677076365
+data2vec (speech),Open weights,1021.0,6.92951677076365
+data2vec (vision),Open weights,1021.0,6.92951677076365
+Detic,Open weights,841.0,6.7357800142423265
+ERNIE-ViLG,Closed weights,70.0,4.2626798770413155
+ERNIE 3.0 Titan,Closed weights,87.0,4.477336814478207
+LDM-1.45B,Open weights,24523.0,10.107407508882579
+XGLM-7.5B,Open weights,381.0,5.945420608606575
+Contriever,Open weights,1477.0,7.298445101508147
+LongT5,Open weights,400.0,5.993961427306569
+GLaM,Closed weights,1198.0,7.089243155027514
+Gopher (280B),Closed weights,1605.0,7.381501894506707
+Student of Games,Closed weights,32.0,3.4965075614664802
+NÜWA,Closed weights,340.0,5.831882477283517
+Florence,Closed weights,1122.0,7.023758954738443
+BASIC-L,Closed weights,241.0,5.488937726156687
+Swin Transformer V2 (SwinV2-G),Open weights,2736.0,7.914617709040679
+ViT-G/14 (LiT),Closed weights,723.0,6.584791392385716
+Masked Autoencoders ViT-H,Open weights,11449.0,9.345745008982385
+CodeT5-base,Open weights,1964.0,7.583247524303362
+Projected GAN,Open weights,280.0,5.638354669333745
+S4,Open weights,3576.0,8.182279739259018
+EfficientZero,Closed weights,324.0,5.783825182329737
+Eve,Closed weights,631.0,6.448889394146858
+base LM+GNN+kNN,Open weights,46.0,3.8501476017100584
+Yuan 1.0,Closed weights,69.0,4.248495242049359
+Megatron-Turing NLG 530B,Closed weights,847.0,6.742880635791903
+AlphaFold-Multimer,Open weights,2694.0,7.899153483343097
+TrOCR,Open weights,616.0,6.424869023905388
+PLATO-XL,Open weights,69.0,4.248495242049359
+HyperCLOVA 204B,Closed weights,92.0,4.532599493153256
+PermuteFormer,Closed weights,23.0,3.1780538303479458
+MEB,Closed weights,26.0,3.295836866004329
+FLAN 137B,Closed weights,5011.0,8.51959031601596
+XLMR-XXL,Open weights,159.0,5.075173815233827
+DNABERT,Open weights,958.0,6.8658910748834385
+Jurassic-1-Jumbo,Closed weights,55.0,4.02535169073515
+W2v-BERT,Closed weights,534.0,6.282266746896006
+YOLOX-X,Open weights,5755.0,8.657998068007258
+6-Act Tether,Open weights,140.0,4.948759890378168
+SEER,Open weights,301.0,5.71042701737487
+GOAT,Closed weights,228.0,5.43372200355424
+HuBERT,Open weights,4518.0,8.41604600941128
+Codex,Closed weights,9577.0,9.167224080902555
+ERNIE 3.0,Open weights,590.0,6.3818160174060985
+Adaptive Input Transformer + RD,Closed weights,538.0,6.289715570908998
+Fold2Seq,Closed weights,56.0,4.04305126783455
+EfficientNetV2-XL,Open weights,4324.0,8.37216741936598
+StyleGAN3-R,Open weights,2031.0,7.616775808698373
+StyleGAN3-T,Open weights,2031.0,7.616775808698373
+ALIGN,Closed weights,5463.0,8.605936401250625
+Denoising Diffusion Probabilistic Models (LSUN Bedroom),Open weights,30642.0,10.33015953028869
+DeBERTa,Open weights,3764.0,8.233503140233994
+CoAtNet,Closed weights,1589.0,7.371489295214277
+EMDR,Open weights,191.0,5.2574953720277815
+ViT-G/14,Closed weights,1393.0,7.2399325913204695
+ByT5-XXL,Open weights,688.0,6.535241271013659
+CogView,Open weights,979.0,6.887552571664617
+Transformer local-attention (NesT-B),Open weights,5734.0,8.65434302956347
+MedBERT,Closed weights,835.0,6.728628613084702
+ADM,Open weights,11766.0,9.37305428246393
+Generative BST,Open weights,1123.0,7.024649030453636
+M6-T,Closed weights,76.0,4.343805421853684
+Meta Pseudo Labels,Closed weights,766.0,6.642486801367256
+SRU++ Large,Open weights,54.0,4.007333185232471
+Rational DQN Average,Closed weights,26.0,3.295836866004329
+MSA Transformer,Open weights,644.0,6.4692503167957724
+top-down frozen classifier,Closed weights,2.0,1.0986122886681098
+DeiT-B,Open weights,9077.0,9.113609183016411
+Switch,Open weights,3888.0,8.265907334155747
+BigSSL,Closed weights,204.0,5.3230099791384085
+CLIP (ResNet-50),Open weights,48743.0,10.79433739192833
+CLIP (ViT L/14@336px),Open weights,48743.0,10.79433739192833
+DALL-E,Closed weights,6403.0,8.764678074116606
+ERNIE-Doc (247M),Open weights,64.0,4.174387269895637
+CT-MoS (WT2),Closed weights,36.0,3.6109179126442243
+DensePhrases,Open weights,128.0,4.859812404361672
+VQGAN + CLIP,Open weights,4226.0,8.34924780056679
+ESM1b,Open weights,2637.0,7.87777633327726
+CPM-Large,Open weights,129.0,4.867534450455582
+AlphaFold 2,Open weights,31909.0,10.370674719272289
+KEPLER,Closed weights,819.0,6.709304340258298
+ViT-Base/32,Open weights,62651.0,11.045350883198553
+ViT-Huge/14,Open weights,62651.0,11.045350883198553
+wave2vec 2.0 LARGE,Open weights,8294.0,9.023408202624545
+German ELECTRA Large,Open weights,333.0,5.811140992976701
+Conformer + Wav2vec 2.0 + Noisy Student,Closed weights,332.0,5.808142489980444
+mT5-XXL,Open weights,2892.0,7.970049304976135
+LUKE,Open weights,766.0,6.642486801367256
+ProBERTa,Open weights,97.0,4.584967478670572
+ERNIE-GEN (large),Open weights,133.0,4.897839799950911
+DeLighT,Closed weights,98.0,4.59511985013459
+EfficientDet,Open weights,6849.0,8.83200393125627
+Hopfield Networks (2020),Open weights,634.0,6.453624998892692
+SemExp,Open weights,723.0,6.584791392385716
+GShard (dense),Closed weights,1992.0,7.597396320212795
+GPT-3 175B (davinci),Closed weights,58240.0,10.97234485305283
+DETR,Open weights,18148.0,9.806370741756401
+Retrieval-Augmented Generator,Open weights,13907.0,9.540219493127752
+Conformer,Closed weights,4054.0,8.307705966549513
+ContextNet,Closed weights,302.0,5.713732805509369
+UnifiedQA,Open weights,816.0,6.705639094860003
+Once for All,Open weights,1536.0,7.337587743538596
+Go-explore,Closed weights,436.0,6.07993319509559
+CURL,Open weights,1280.0,7.155396301896734
+Agent57,Closed weights,587.0,6.376726947898627
+MetNet,Closed weights,345.0,5.846438775057725
+ELECTRA,Open weights,2968.0,7.99598047476376
+Tensor-Transformer(1core)+PN (WT103),Open weights,60.0,4.110873864173311
+Routing Transformer (WT-103),Open weights,754.0,6.626717749249025
+TransformerXL + spectrum control,Closed weights,90.0,4.51085950651685
+TCAN (WT2),Closed weights,47.0,3.871201010907891
+Feedback Transformer,Closed weights,41.0,3.7376696182833684
+SimCLR,Open weights,24316.0,10.09893097320806
+Turing-NLG,Closed weights,114.0,4.74493212836325
+ALBERT-xxlarge,Open weights,7447.0,8.915700818956903
+Perceiver IO (optical flow),Closed weights,816.0,6.705639094860003
+TaLK Convolution,Closed weights,30.0,3.4339872044851463
+Theseus 6/768,Open weights,224.0,5.41610040220442
+Meena,Closed weights,1020.0,6.928537818164665
+ContextNet + Noisy Student,Closed weights,264.0,5.579729825986222
+AlphaFold,Closed weights,2773.0,7.928045600874777
+Big Transfer (BiT-L),Closed weights,1361.0,7.216709486709457
+DD-PPO,Closed weights,611.0,6.416732282512326
+OpenAI Five,Closed weights,2137.0,7.6676260915849905
+OpenAI Five Rerun,Closed weights,2137.0,7.6676260915849905
+MMLSTM (PTB),Closed weights,19.0,2.995732273553991
+MMLSTM (WT-2),Closed weights,19.0,2.995732273553991
+StarGAN v2,Open weights,2072.0,7.636752112435779
+StyleGAN2,Open weights,7908.0,8.975756630519417
+Transformer-XL DeFINE (141M),Closed weights,29.0,3.4011973816621555
+Photo-Geometric Autoencoder,Open weights,338.0,5.82600010738045
+MuZero,Closed weights,2491.0,7.820840879907344
+Transformer - LibriVox + Decoding/Rescoring,Open weights,263.0,5.575949103146316
+MoCo,Open weights,14915.0,9.610189741298711
+Noisy Student (L2),Closed weights,2743.0,7.917171988845776
+CamemBERT,Open weights,1083.0,6.988413181999592
+Sandwich Transformer,Closed weights,97.0,4.584967478670572
+XLM-RoBERTa,Open weights,8373.0,9.032886946579088
+Base LM + kNN LM + Continuous Cache,Closed weights,1049.0,6.956545443151569
+AlphaStar,Closed weights,4093.0,8.317277766221235
+BART-large,Open weights,12770.0,9.454932254496262
+T5-11B,Open weights,25683.0,10.153623508913938
+T5-3B,Open weights,25683.0,10.153623508913938
+AlphaX-1,Closed weights,100.0,4.61512051684126
+DistilBERT,Open weights,9714.0,9.18142636181154
+ALBERT,Open weights,7447.0,8.915700818956903
+Adaptive Inputs + LayerDrop,Open weights,702.0,6.555356891810665
+Megatron-BERT,Closed weights,2766.0,7.925518979786926
+Megatron-LM (1.2B),Closed weights,2766.0,7.925518979786926
+Megatron-LM (8.3B),Closed weights,2766.0,7.925518979786926
+"Mogrifier (d2, MoS2, MC) + dynamic eval",Closed weights,109.0,4.700480365792417
+EN^2AS with performance reward,Closed weights,1.0,0.6931471805599453
+Pluribus,Closed weights,797.0,6.682108597449809
+BigBiGAN,Open weights,576.0,6.3578422665081
+RoBERTa Large,Open weights,29641.0,10.29694755351686
+Walking Minotaur robot,Closed weights,493.0,6.202535517187923
+LaNet-L (CIFAR-10),Open weights,48.0,3.8918202981106265
+PG-SWGAN,Closed weights,136.0,4.919980925828125
+FixRes ResNeXt-101 WSL,Open weights,477.0,6.169610732491456
+Char-CNN-BiLSTM,Closed weights,2.0,1.0986122886681098
+AWD-LSTM + MoS + Partial Shuffled,Open weights,126.0,4.844187086458591
+Transformer-XL Large + Phrase Induction,Closed weights,14.0,2.70805020110221
+XLM,Open weights,2986.0,8.00202481821611
+XLNet,Open weights,9353.0,9.143559338285831
+DLRM-2020,Closed weights,908.0,6.812345094177479
+EfficientNet-L2,Open weights,23945.0,10.08355657427679
+CPC v2,Closed weights,1556.0,7.350516171833998
+AWD-LSTM-DRILL + dynamic evaluation† (WT2),Open weights,7.0,2.0794415416798357
+ResNeXt-101 Billion-scale,Open weights,490.0,6.19644412779452
+Neuro-Symbolic Concept Learner,Closed weights,837.0,6.731018100482083
+BERT-Large-CAS (PTB+WT2+WT103),Closed weights,139.0,4.941642422609304
+Transformer-XL + RMS dynamic eval,Closed weights,47.0,3.871201010907891
+True-Regularization+Finetune+Dynamic-Eval,Closed weights,26.0,3.295836866004329
+WeNet (Penn Treebank),Closed weights,5.0,1.791759469228055
+Cross-lingual alignment,Open weights,221.0,5.402677381872279
+SciBERT,Open weights,3705.0,8.217708406845306
+NMT Transformer 437M,Closed weights,539.0,6.29156913955832
+KataGo,Open weights,111.0,4.718498871295094
+GPT-2 (1.5B),Open weights,26463.0,10.183540597823418
+Hanabi 4 player,Closed weights,229.0,5.438079308923196
+MT-DNN,Open weights,1350.0,7.208600337960199
+Transformer-XL (257M),Open weights,4320.0,8.371242135931933
+Transformer ELMo,Closed weights,459.0,6.131226489483141
+StyleGAN,Open weights,14496.0,9.581697010450897
+GPipe (Transformer),Unknown,1218.0,7.105786129481271
+Multi-cell LSTM,Closed weights,6.0,1.9459101490553132
+Fine-tuned-AWD-LSTM-DOC (fin),Closed weights,2.0,1.0986122886681098
+Mesh-TensorFlow Transformer 2.9B (translation),Closed weights,437.0,6.082218910376446
+Mesh-TensorFlow Transformer 4.9B (language),Closed weights,437.0,6.082218910376446
+MemoReader,Closed weights,17.0,2.8903717578961645
+TrellisNet,Closed weights,164.0,5.10594547390058
+BERT-Large,Open weights,114811.0,11.651051287021488
+MetaMimic,Unknown,26.0,3.295836866004329
+Transformer (Adaptive Input Embeddings) WT103,Open weights,433.0,6.073044534100405
+LSTM+NeuralCache,Closed weights,3.0,1.3862943611198906
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)",Closed weights,152.0,5.030437921392435
+Transformer + Simple Recurrent Unit,Closed weights,306.0,5.726847747587197
+(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),Open weights,37.0,3.6375861597263857
+Big Transformer for Back-Translation,Open weights,1155.0,7.052721049232323
+AWD-LSTM-MoS+PDR + dynamic evaluation (WT2),Closed weights,6.0,1.9459101490553132
+Big-Little Net,Open weights,101.0,4.624972813284271
+Big-Little Net (speech),Open weights,101.0,4.624972813284271
+FTW (For The Win),Closed weights,802.0,6.688354713946762
+MobileNetV2,Unknown,16899.0,9.735068900911164
+Relational Memory Core,Closed weights,235.0,5.4638318050256105
+GPT-1,Open weights,13799.0,9.532423871145296
+aLSTM(depth-2)+RecurrentPolicy (WT2),Closed weights,12.0,2.5649493574615367
+Dropout-LSTM+Noise(Bernoulli) (WT2),Closed weights,27.0,3.332204510175204
+ResNeXt-101 32x48d,Open weights,1462.0,7.288244401020124
+YOLOv3,Closed weights,25147.0,10.132533649502951
+4 layer QRNN (h=2500),Closed weights,183.0,5.214935757608986
+Chinese - English translation,Unknown,623.0,6.436150368369428
+TCN (P-MNIST),Unknown,6496.0,8.77909581088053
+DeepLabV3+,Unknown,16559.0,9.71474542793925
+IMPALA,Closed weights,1829.0,7.512071245835466
+ELMo,Unknown,12156.0,9.405660414555793
+QRNN,Closed weights,5.0,1.791759469228055
+AlphaZero,Closed weights,2071.0,7.6362696033793735
+TriNet,Unknown,3553.0,8.175829008714597
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",Closed weights,416.0,6.0330862217988015
+DCN+,Closed weights,121.0,4.804021044733257
+Fraternal dropout + AWD-LSTM 3-layer (WT2),Closed weights,55.0,4.02535169073515
+S-Norm,Unknown,483.0,6.182084906716632
+PhraseCond,Unknown,22.0,3.1354942159291497
+ProgressiveGAN,Unknown,8487.0,9.046408680293819
+AlphaGo Master,Closed weights,10021.0,9.21253795551967
+AlphaGo Zero,Closed weights,10021.0,9.21253795551967
+AWD-LSTM+WT+Cache+IOG (WT2),Closed weights,7.0,2.0794415416798357
+LSTM + dynamic eval,Closed weights,147.0,4.997212273764115
+ISS,Closed weights,146.0,4.990432586778736
+PyramidNet,Open weights,750.0,6.621405651764134
+SENet (ImageNet),Unknown,33922.0,10.431848529391178
+GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2),Closed weights,4.0,1.6094379124341003
+Libratus,Closed weights,104.0,4.653960350157523
+NeuMF (Pinterest),Unknown,7004.0,8.854379458771108
+EI-REHN-1000D,Closed weights,6.0,1.9459101490553132
+AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2),Closed weights,1176.0,7.0707241072602764
+RetinaNet-R101,Unknown,16437.0,9.707351006708445
+RetinaNet-R50,Unknown,16437.0,9.707351006708445
+GSM,Unknown,806.0,6.693323668269949
+NASNet-A,Unknown,6151.0,8.72453251118548
+PSPNet,Unknown,13377.0,9.501366845678353
+AWD-LSTM,Closed weights,555.0,6.320768294250582
+JFT,Unknown,2712.0,7.905810312658931
+ShuffleNet v1,Unknown,8325.0,9.02713842775492
+NoisyNet-Dueling,Closed weights,1007.0,6.915723448631314
+DeepLabV3,Unknown,9873.0,9.197660318818809
+HRA,Unknown,285.0,5.655991810819852
+Transformer,Closed weights,159251.0,11.97824313222525
+EDSR,Unknown,7151.0,8.87514731685335
+Reading Twice for NLU,Unknown,62.0,4.143134726391533
+PointNet++,Unknown,14031.0,9.549095714611964
+Inflated 3D ConvNet,Unknown,9494.0,9.158520623246385
+SRGAN,Closed weights,11592.0,9.358156746670401
+Mnemonic Reader,Unknown,217.0,5.384495062789089
+DeepLab (2017),Unknown,20019.0,9.90448705286921
+MobileNet,Unknown,24853.0,10.12077398436594
+WGAN-GP,Closed weights,10824.0,9.28961355287069
+Mask R-CNN,Unknown,31837.0,10.36841582391508
+Prototypical networks,Unknown,9877.0,9.19806534110057
+DnCNN,Unknown,7779.0,8.959311617172437
+MoE-Multi,Closed weights,4587.0,8.431199478249262
+OR-WideResNet,Unknown,285.0,5.655991810819852
+DeepStack,Unknown,998.0,6.906754778648554
+YOLOv2,Open weights,17523.0,9.771326648933789
+GAN-Advancer,Closed weights,9798.0,9.190035618635818
+Elastic weight consolidation,Unknown,9809.0,9.191157552559408
+PointNet,Unknown,17492.0,9.769556079890267
+Image-to-image cGAN,Unknown,22297.0,10.012252267327517
+PolyNet,Unknown,282.0,5.645446897643238
+ResNeXt-101 (64×4d),Open weights,11620.0,9.360569085222874
+ResNeXt-50,Open weights,11620.0,9.360569085222874
+BIDAF,Open weights,2246.0,7.717351272185329
+NAS with base 8 and shared embeddings,Closed weights,5894.0,8.68185981297147
+NASv3 (CIFAR-10),Unknown,5894.0,8.68185981297147
+VD-LSTM+REAL Large,Closed weights,404.0,6.003887067106539
+Xception,Unknown,17674.0,9.779906490764773
+GNMT,Closed weights,7254.0,8.889446165318288
+Pointer Sentinel-LSTM (medium),Closed weights,4010.0,8.296795865770052
+Wide Residual Network,Unknown,8849.0,9.088172738001974
+ResNet-1001,Unknown,10822.0,9.289428778295147
+ResNet-200,Closed weights,10822.0,9.289428778295147
+Youtube recommendation model,Unknown,3531.0,8.16961956172385
+WaveNet,Unknown,8196.0,9.011523512653032
+DenseNet-264,Open weights,43094.0,10.6711622600815
+SimpleNet,Unknown,128.0,4.859812404361672
+Character-enriched word2vec,Unknown,10744.0,9.282195809076612
+R-FCN,Unknown,6003.0,8.700181192753353
+PixelCNN,Unknown,3079.0,8.03268487596762
+Gated HORNN (3rd order),Closed weights,77.0,4.356708826689592
+Named Entity Recognition model,Unknown,3100.0,8.03947991910045
+SqueezeNet,Unknown,8366.0,9.032050676295599
+Inception-ResNet-V2,Unknown,15506.0,9.64904681386415
+Inceptionv4,Unknown,15506.0,9.64904681386415
+A3C FF hs,Unknown,9971.0,9.207536444643448
+AlphaGo Lee,Closed weights,18175.0,9.807857321520878
+"Variational (untied weights, MC) LSTM (Large)",Closed weights,1838.0,7.516977224604321
+Advantage Learning,Unknown,166.0,5.117993812416755
+ResNet-101 (ImageNet),Open weights,228517.0,12.339370260830908
+ResNet-110 (CIFAR-10),Unknown,228517.0,12.339370260830908
+ResNet-152 (ImageNet),Unknown,228517.0,12.339370260830908
+SSD,Open weights,39468.0,10.58327083263794
+Inception v3,Unknown,30915.0,10.33902912822676
+Netflix Recommender System,Unknown,1092.0,6.996681488176539
+Multi-scale Dilated CNN,Unknown,9368.0,9.145161645951188
+AlphaGo Fan,Closed weights,18175.0,9.807857321520878
+Deep Deterministic Policy Gradients,Unknown,15374.0,9.640498092674719
+BPE,Unknown,8685.0,9.069467813094768
+BatchNorm,Unknown,46718.0,10.751906213163448
+YOLO,Unknown,45325.0,10.721636098258875
+Faster R-CNN,Open weights,72570.0,11.192320671976058
+Fast R-CNN,Unknown,28324.0,10.251500085896208
+genCNN + dyn eval,Closed weights,33.0,3.5263605246161616
+DQN-2015,Unknown,25403.0,10.142661920922865
+TRPO,Closed weights,8305.0,9.024733424190698
+"MSRA (C, PReLU)",Unknown,20475.0,9.927008747577474
+ADAM (CIFAR-10),Closed weights,166267.0,12.021356223333946
+Fractional Max-Pooling,Unknown,672.0,6.511745329644728
+SNM-skip,Unknown,14.0,2.70805020110221
+Cascaded LNet-ANet,Unknown,9584.0,9.167954655479745
+Fully Convolutional Networks,Unknown,41855.0,10.64199043481687
+LRCN,Unknown,6380.0,8.761080103868347
+Spatially-Sparse CNN,Unknown,260.0,5.564520407322694
+Deeply-supervised nets,Unknown,2509.0,7.828038032125829
+GoogLeNet / InceptionV1,Unknown,47229.0,10.762784562890163
+SPN-4+KN5,Closed weights,102.0,4.634728988229636
+Seq2Seq LSTM,Unknown,22025.0,9.999978852724889
+VGG16,Unknown,111439.0,11.621241608453687
+VGG19,Unknown,111439.0,11.621241608453687
+RNNsearch-50*,Unknown,29415.0,10.289294022981109
+SmooCT,Unknown,16.0,2.833213344056216
+DeepFace,Unknown,6398.0,8.76389700713946
+Multiresolution CNN,Unknown,6254.0,8.741136422901011
+RNN-WER,Unknown,2805.0,7.939515260662406
+SPPNet,Unknown,12524.0,9.435481925953065
+GANs,Unknown,36870.0,10.515180613182057
+Two-stream ConvNets for action recognition,Unknown,8181.0,9.009691898489343
+GRUs,Unknown,26262.0,10.175916383525095
+Dropout: SVHN,Closed weights,41962.0,10.644543556617958
+HyperNEAT,Unknown,195.0,5.278114659230517
+GloVe (32B),Unknown,30643.0,10.330192163636712
+GloVe (6B),Unknown,30643.0,10.330192163636712
+OverFeat,Unknown,5148.0,8.546557800046141
+Image generation,Unknown,21760.0,9.987874655796293
+DQN,Unknown,13665.0,9.522666275340724
+Network in Network,Unknown,6686.0,8.80792062205398
+RNN for 1B words,Unknown,1205.0,7.095064377287131
+TransE,Unknown,8347.0,9.029777268197092
+Visualizing CNNs,Unknown,17026.0,9.742555598420644
+R-CNN (T-net),Unknown,28903.0,10.271735272827476
+Word2Vec (large),Unknown,35201.0,10.468858178153916
+Word2Vec (small),Unknown,35201.0,10.468858178153916
+Selective Search,Unknown,5642.0,8.63817111796914
+PreTrans-3L-250H,Unknown,8965.0,9.101194924715385
+DistBelief NNLM,Unknown,41000.0,10.62135173563291
+Bayesian automated hyperparameter tuning,Unknown,9316.0,9.139595967450425
+RNN+LDA+KN5+cache,Closed weights,716.0,6.57507584059962
+AlexNet,Unknown,125497.0,11.740045101172011
+Context-dependent RNN,Unknown,707.0,6.56244409369372
+Unsupervised High-level Feature Learner,Unknown,2909.0,7.975908360165538
+Dropout (CIFAR),Closed weights,7999.0,8.987196820661973
+Dropout (ImageNet),Closed weights,7999.0,8.987196820661973
+Dropout (MNIST),Closed weights,7999.0,8.987196820661973
+Dropout (TIMIT),Closed weights,7999.0,8.987196820661973
+NLP from scratch,Unknown,7640.0,8.941283763647567
+Adaptive Subgrad,Unknown,11018.0,9.307376334487778
+Cross-Lingual POS Tagger,Unknown,318.0,5.765191102784844
+Deep rectifier networks,Unknown,8616.0,9.061492275239766
+RNN LM,Unknown,6038.0,8.705993714307901
+YouTube Video Recommendation System,Unknown,1160.0,7.057036981697891
+ReLU (LFW),Unknown,18270.0,9.813070382411665
+ReLU (NORB),Unknown,18270.0,9.813070382411665
+Feedforward NN,Unknown,18606.0,9.831293132987641
+Stacked Denoising Autoencoders,Unknown,7411.0,8.91085558740525
+Super-vector coding,Unknown,696.0,6.546785410760524
+BellKor 2007,Unknown,241.0,5.488937726156687
+MatrixFac for Recommenders,Unknown,9234.0,9.13075589263334
+BellKor 2008,Unknown,162.0,5.093750200806762
+BellKor 2009,Unknown,513.0,6.2422232654551655
+BigChaos OptiBlend,Unknown,237.0,5.472270673671475
+Pragmatic Theory solution (Netflix 2009),Unknown,111.0,4.718498871295094
+GPU DBNs,Unknown,1032.0,6.940222469119639
+RBM Image Classifier,Unknown,39635.0,10.58749307517879
+BigChaos 2008,Unknown,35.0,3.58351893845611
+Sparse digit recognition SVM,Unknown,124.0,4.8283137373023015
+Deep Multitask NLP Network,Unknown,7095.0,8.867286523989415
+Denoising Autoencoders,Unknown,7894.0,8.973984926689743
+BLSTM for handwriting (2),Unknown,341.0,5.834810737062605
+Enhanced Neighborhood-Based Filtering,Unknown,687.0,6.5337888379333435
+BLSTM for handwriting (1),Unknown,287.0,5.662960480135946
+λ-WASP,Unknown,383.0,5.950642552587727
+Greedy layer-wise DNN training,Unknown,5605.0,8.631592731724734
+Local Binary Patterns for facial recognition,Unknown,5915.0,8.68541582383069
+Deep Belief Nets,Unknown,16071.0,9.68483390649477
+Dimensionality Reduction,Unknown,15697.0,9.66128859468676
+Spatial Pyramid Matching,Unknown,9807.0,9.190953658175992
+FAST,Unknown,5419.0,8.597851094433691
+TFE SVM,Unknown,365.0,5.902633333401366
+Histograms of Oriented Gradients,Unknown,36578.0,10.507229584228375
+NPLM (AP News),Unknown,7637.0,8.940891067785461
+NPLM (Brown),Unknown,7637.0,8.940891067785461
+LDA,Unknown,38724.0,10.56424066528507
+Statistical Shape Constellations,Unknown,949.0,6.856461984594587
+Thumbs Up?,Unknown,10656.0,9.273972232220956
+Decision tree (classification),Unknown,23449.0,10.062625773874425
+Gradient Boosting Machine,Unknown,17891.0,9.792108964552739
+Immediate trihead,Unknown,422.0,6.0473721790462776
+Neural LM,Unknown,7637.0,8.940891067785461
+IBM Model 4,Unknown,1921.0,7.561121589530238
+LSTM with forget gates,Unknown,6283.0,8.745761999375512
+LeNet-5,Unknown,57900.0,10.96648993456911
+LSTM,Unknown,98595.0,11.498785971816506
+Bidirectional RNN,Unknown,7990.0,8.986071187374463
+Deep Blue,Closed weights,1992.0,7.597396320212795
+AdaBoost.M2 Digit Recognition,Unknown,12977.0,9.471010895181113
+System 11,Unknown,6011.0,8.701512750872865
+Support Vector Machines,Unknown,48968.0,10.798942723822146
+GroupLens,Unknown,7733.0,8.953381472167242
+IBM-5,Unknown,5752.0,8.657476736863293
+TD-Gammon,Unknown,1344.0,7.20414929203594
+Zip CNN,Unknown,11725.0,9.369563877524161
+Q-learning,Unknown,8025.0,8.990441550826862
+NetTalk (dictionary),Unknown,2558.0,7.847371836159788
+NetTalk (transcription),Unknown,2558.0,7.847371836159788
+Optimized Multi-Scale Edge Detection,Unknown,37931.0,10.543550362003618
+MLP with back-propagation,Unknown,29621.0,10.296272607486918
+Error Propagation,Unknown,27322.0,10.215484117319336
+ASE+ACE,Unknown,4296.0,8.365672383774996
+Hopfield network,Unknown,23315.0,10.056895099165441
+Kohonen network,Unknown,11841.0,9.37940781309172
+Neocognitron,Unknown,5782.0,8.662677858158219
+Cognitron,Unknown,791.0,6.674561391814426
+Boxes (pole),Unknown,590.0,6.3818160174060985
+GLEE,Unknown,590.0,6.3818160174060985
+MADALINE I,Unknown,75.0,4.330733340286331
+ADALINE,Unknown,6329.0,8.753055515138222
+Perceptron (1960),Unknown,394.0,5.978885764901122
+Pattern recognition and reading by machine,Unknown,587.0,6.376726947898627
+Samuel Neural Checkers,Unknown,5063.0,8.529911963824013
+Pandemonium (morse),Unknown,1453.0,7.282073658093465
+Perceptron Mark I,Unknown,1610.0,7.384610383176974
+Self Organizing System,Unknown,93.0,4.543294782270004
+Sequence-based pattern recognition,Unknown,290.0,5.673323267171493
+Genetic algorithm,Unknown,266.0,5.58724865840025
+SNARC,Unknown,33.0,3.5263605246161616

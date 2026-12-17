@@ -1,0 +1,35 @@
+{
+  "rows": 1102,
+  "columns": 62,
+  "date_min": "1950-07-02",
+  "date_max": "2026-11-10",
+  "unique_models": 1102,
+  "frontier_models": 124,
+  "citation_observed": 624,
+  "zero_citations": 3,
+  "selected_method": "bic_forward",
+  "selected_groups": [
+    "year",
+    "openness",
+    "frontier"
+  ],
+  "lasso_selected_features": [
+    "is_frontier_numeric",
+    "is_finetune_numeric",
+    "primary_domain_filled_Biology",
+    "primary_domain_filled_Image generation",
+    "primary_domain_filled_Language",
+    "primary_domain_filled_Multimodal",
+    "primary_domain_filled_Other",
+    "primary_domain_filled_Recommendation",
+    "primary_domain_filled_Video",
+    "primary_domain_filled_Vision",
+    "organization_type_filled_Academia; Government",
+    "organization_type_filled_Academia; Research collective",
+    "organization_type_filled_Industry",
+    "organization_type_filled_Unknown",
+    "openness_Open weights",
+    "openness_Unknown"
+  ],
+  "figure_count": 6
+}

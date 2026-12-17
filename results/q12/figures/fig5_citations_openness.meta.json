@@ -1,0 +1,8 @@
+{
+  "figure": "fig5_citations_openness",
+  "description": "Observed citation counts grouped by openness classification.",
+  "interpretation": "Citation distributions differ across openness groups, but the spread and selection of notable models make citations an incomplete influence measure.",
+  "source": "notable_ai_models(1950-2026).csv",
+  "rows": 624,
+  "generated_by": "analysis/q12.py"
+}

@@ -1,0 +1,8 @@
+{
+  "figure": "fig2_time_trends",
+  "description": "Annual record count and observed median scale indicators.",
+  "interpretation": "The annual record count and reported scale both rise in the modern period, while the plotted scale statistics use log10 of the annual median.",
+  "source": "notable_ai_models(1950-2026).csv",
+  "rows": 62,
+  "generated_by": "analysis/q12.py"
+}

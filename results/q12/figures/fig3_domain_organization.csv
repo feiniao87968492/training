@@ -1,0 +1,21 @@
+category,count,type
+Language,475,Primary domain
+Vision,228,Primary domain
+Multimodal,87,Primary domain
+Image generation,49,Primary domain
+Games,47,Primary domain
+Biology,45,Primary domain
+Speech,37,Primary domain
+Robotics,28,Primary domain
+Video,22,Primary domain
+Other,17,Primary domain
+Industry,638,Organization type
+Academia,243,Organization type
+Industry; Academia,85,Organization type
+Academia; Industry,82,Organization type
+Unknown,20,Organization type
+Academia; Research collective,6,Organization type
+Research collective,5,Organization type
+Government,4,Organization type
+Industry; Government,4,Organization type
+Academia; Government,3,Organization type
