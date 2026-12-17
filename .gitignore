@@ -1,0 +1,12 @@
+/2027_MCM_Training_Model_2.pdf
+/Data_Dictionary.xlsx
+/notable_ai_models(1950-2026).csv
+__pycache__/
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.venv/
