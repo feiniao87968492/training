@@ -8,11 +8,11 @@ The citation field is observed for 624 models and is zero for three of them. Mis
 
 \subsection{Missingness and anomaly checks}
 
-The missingness panel in Figure~\ref{fig:q12-missing-time} shows that missingness is concentrated in operational training fields. Hardware utilization, cloud cost, upfront cost, and fine-tuning compute have missing rates above 95\%. Parameters are missing for 33.4\% of all models, training compute for 50.5\%, and citations for 43.4\%. The row-wise distribution and all field-level counts are exported in \texttt{results/q12/missingness\_by\_field.csv} and \texttt{results/q12/missingness\_by\_row.csv}.
+The missingness panel in Figure~\ref{fig:q12-missing-time} shows that missingness is concentrated in operational training fields. Hardware utilization, cloud cost, upfront cost, and fine-tuning compute have missing rates above 95\%. Parameters are missing for 33.4\% of all models, training compute for 50.5\%, and citations for 43.4\%. The row-wise distribution and all field-level counts are exported in the \texttt{results/q12/} directory.
 
 For each original field, we tested association between its missingness indicator and publication year using Spearman correlation. We used chi-square tests for organization type and openness. A five-percent threshold was used as a screening rule. Missingness in the core fields is related to publication year and openness. Parameter missingness is also related to organization type. Citation missingness is strongly related to all three screening variables. These results reject a blanket missing-completely-at-random assumption. They are consistent with selective disclosure and historical recording differences, so the analysis uses missingness indicators and reports complete-case sensitivity results. The tests are association screens and do not establish a causal missing-data mechanism.
 
-Positive numeric scale fields are inspected on the $\log_{10}$ scale. The outlier rule is the $1.5$ IQR fence applied after the log transformation. This flags 19 parameter observations, 19 training-compute observations, 11 implied-token observations, 3 dataset-size observations, and 2 citation observations. The flagged points are retained because they represent plausible historical or frontier-scale observations rather than transcription errors. Date validity, duplicate checks, and outlier records are exported in \texttt{results/q12/integrity\_summary.csv} and \texttt{results/q12/log\_scale\_outliers.csv}.
+Positive numeric scale fields are inspected on the $\log_{10}$ scale. The outlier rule is the $1.5$ IQR fence applied after the log transformation. This flags 19 parameter observations, 19 training-compute observations, 11 implied-token observations, 3 dataset-size observations, and 2 citation observations. The flagged points are retained because they represent plausible historical or frontier-scale observations rather than transcription errors. Date validity, duplicate checks, and outlier records are exported in the \texttt{results/q12/} directory.
 
 \subsection{Core indicator handling}
 
@@ -31,7 +31,7 @@ Table~\ref{tab:q12-descriptive} reports descriptive values on the scale used for
 \caption{Descriptive statistics on the analysis scale}
 \label{tab:q12-descriptive}
 \small
-\begin{tabularx}{\linewidth}{lrrrrrr}
+\begin{tabularx}{\linewidth}{Xrrrrrr}
 \toprule
 Variable & $n$ & Mean & Median & $Q_{25}$ & $Q_{75}$ & Skewness\\
 \midrule
@@ -77,23 +77,24 @@ The time plot shows rising annual record counts and increasing reported scale in
 
 The candidate influence model uses
 \[
-y_i=\beta_0+\beta_y(y_i^{\mathrm{pub}}-2015)
-\ +\beta_p\log_{10}(P_i)
-\ +\beta_c\log_{10}(C_i)
-\ +\boldsymbol{\gamma}^{\mathsf T}\mathbf{D}_i
-\ +\boldsymbol{\delta}^{\mathsf T}\mathbf{O}_i
-\ +\beta_fF_i+\beta_tT_i+\varepsilon_i,
+\begin{aligned}
+y_i={}&\beta_0+\beta_y(y_i^{\mathrm{pub}}-2015)
++\beta_p\log_{10}(P_i)+\beta_c\log_{10}(C_i)\\
+&+\boldsymbol{\gamma}^{\mathsf T}\mathbf{D}_i
++\boldsymbol{\delta}^{\mathsf T}\mathbf{O}_i
++\beta_fF_i+\beta_tT_i+\varepsilon_i.
+\end{aligned}
 \]
 where $P_i$ is parameter count, $C_i$ is training compute, $\mathbf{D}_i$ contains primary-domain indicators, $\mathbf{O}_i$ contains organization-type and openness indicators, $F_i$ marks frontier models, and $T_i$ marks fine-tuned models. The full candidate contains missingness indicators for the two imputed scale variables. The coefficient on a continuous variable is the change in $\log(1+\text{citations})$ for a one-unit increase in that predictor, conditional on the other terms. For a binary indicator, $\exp(\beta)$ is the multiplicative change in the conditional geometric mean of $1+\text{citations}$, so $\exp(\beta)-1$ is its proportional change. It should not be read as a ratio of arithmetic expected citation counts.
 
-Because 36 extra citation rows belong to repeated links, random row splitting could place related records in different partitions. We therefore split by link group. The observed-citation sample contains 371 training rows from 352 link groups, 122 validation rows from 118 link groups, and 131 independent test rows from 118 link groups. Imputation statistics, categorical reference columns, and Lasso scaling are learned from the training partition. The validation partition is used to choose among pre-specified candidates. After the BIC OLS specification is frozen, it is refit on training plus validation data and evaluated once on the independent test partition.
+Random row splitting could place related records in different partitions. Grouping by source link gives 371 training rows (352 groups), 122 validation rows (118 groups), and 131 held-out test rows (118 groups). Imputation and Lasso scaling use training data. We align dummy columns to the training design; all three partitions have the same reference levels (3D modeling, Academia, closed weights). A category absent from training has no separately estimated effect and is scored at the reference level. We choose among prespecified OLS candidates on validation RMSE; complete-case and positive-citation subsets are sensitivities, not contenders on identical records. After selection, the BIC specification is refit on training plus validation data and evaluated once on the held-out test partition.
 
 \begin{table}[H]
 \centering
 \caption{Pre-specified validation ablation}
 \label{tab:q12-ablation}
 \small
-\begin{tabularx}{\linewidth}{lrrrr}
+\begin{tabularx}{\linewidth}{Xrrrr}
 \toprule
 Candidate & $n_{\mathrm{train}}$ & $n_{\mathrm{val}}$ & $R^2_{\mathrm{val}}$ & RMSE$_{\mathrm{val}}$\\
 \midrule
@@ -123,7 +124,7 @@ The full model's VIF table is retained because it documents the selection decisi
 \caption{Refitted BIC model coefficients}
 \label{tab:q12-coefficients}
 \small
-\begin{tabularx}{\linewidth}{lrrrr}
+\begin{tabularx}{\linewidth}{XrrrX}
 \toprule
 Term & Coefficient & Std. error & $p$-value & Interpretation\\
 \midrule
@@ -137,7 +138,7 @@ Frontier model & 1.5385 & 0.3010 & $<0.001$ & $\exp(\beta)=4.66$\\
 
 Relative to closed-weight models, the open-weight coefficient corresponds to a 3.32-fold conditional geometric mean of citation-plus-one after conditioning on year and frontier status. The Unknown category has a larger coefficient, which is interpreted as a disclosure and selection signal rather than as an openness effect. Frontier status corresponds to a 4.66-fold conditional geometric mean of citation-plus-one. These effects are conditional associations within a selected notable-model database.
 
-The Breusch--Pagan test gives $F=1.067$ with $p=0.372$, so the five-percent test does not reject homoscedasticity for the refitted BIC model. Figure~\ref{fig:q12-residuals} provides the residual-versus-fitted and normal Q--Q diagnostics. The Q--Q plot records departures from normality in the tails, which is expected for a citation outcome with influential observations. The residual data and diagnostic figure are exported in \texttt{results/q12/residual\_data.csv} and \texttt{results/q12/figures/fig6\_residual\_diagnostics.csv}.
+The Breusch--Pagan test gives $F=1.067$ with $p=0.372$, so the five-percent test does not reject homoscedasticity for the refitted BIC model. Figure~\ref{fig:q12-residuals} provides the residual-versus-fitted and normal Q--Q diagnostics. The Q--Q plot records departures from normality in the tails, which is expected for a citation outcome with influential observations. The residual data and diagnostic CSV are exported in the \texttt{results/q12/} directory.
 
 \begin{figure}[H]
 \centering
