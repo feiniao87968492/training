@@ -1,0 +1,1103 @@
+row_id,model,family_group,open_group
+0,Gemini 4 Carbon,0,False
+1,Claude Fable 5.2,1,False
+2,Claude Mythos 5.2,1,Unknown
+3,Inkling 2 Small,3,True
+4,Ripple-65B Preview,4,True
+5,MAI-Base-2,5,False
+6,Grok Voice 3.0,6,False
+7,Gemini 4 Argon,7,False
+8,Muse Wonder,8,False
+9,Muse Wonder Full,8,False
+10,Mistral Large 4,10,True
+11,GPT-6.1 Sol,11,False
+12,Claude Sonnet 5.5,12,False
+13,Claude Opus 5.5,13,False
+14,GPT-6 Luna,14,False
+15,GPT-6 Luna Decisions,14,False
+16,GPT-6 Sol,14,False
+17,MiMo-V2.6 Pro,17,True
+18,Grok 4.7,18,False
+19,Step 5 Preview,19,False
+20,DeepSeek V4.1 Flash,20,True
+21,ChatGPT Images 2.5,21,False
+22,GPT-Image-2.5 Flare,21,False
+23,GPT-Image-2.5 Sunburst,21,False
+24,Mercury 2.5,24,False
+25,GPT-6 Astra,25,False
+26,OpenEvidence Darwin,26,False
+27,WeatherNext 3,27,False
+28,Gemini 3.8 Flash,28,False
+29,Muse Spark 1.3,29,False
+30,Claude Fable 5.1,30,False
+31,Tencent Hy4 preview,31,True
+32,GLM-5.3-Flash,32,True
+33,GEN-1.5,33,False
+34,GLM-5.3,34,True
+35,GPT-5.6 Cyber,35,False
+36,Qwen3.8-2.4T-A95B,36,True
+37,Motif-3,37,True
+38,Muse Spark 1.2,38,False
+39,SeedRealtime,39,False
+40,K-EXAONE 2.0,40,True
+41,A.X K2,41,True
+42,Claude Opus 5,42,False
+43,Qwen 3.8 Max,43,False
+44,Kimi K3,44,True
+45,Inkling,45,True
+46,Tencent Hy3,46,True
+47,LongCat-2.0,47,True
+48,Solar Open2 250B,48,True
+49,Claude Fable 5,49,False
+50,Claude Mythos 5,49,False
+51,Nemotron 3 Ultra,51,True
+52,Qwen3.7-Plus,43,False
+53,MAI-Code-1-Flash,53,False
+54,MAI-Image-2.5,54,False
+55,MAI-Image-2.5-Flash,54,False
+56,MiniMax-M3,56,True
+57,Claude Opus 4.8,57,False
+58,Gemini 3.5 Flash,58,False
+59,Composer 2.5,59,False
+60,TML-Interaction-Small,60,False
+61,GPT-5.5 Cyber,61,False
+62,GPT-5.5 Instant,62,False
+63,Mistral Medium 3.5,63,True
+64,DeepSeek-V4-Flash,64,True
+65,DeepSeek-V4-Pro,64,True
+66,GPT-5.5,61,False
+67,GPT-5.5 Pro,61,False
+68,MiMo-V2.5-Pro,68,True
+69,Tencent Hy3 preview,69,True
+70,MiMo-V2.5,70,True
+71,GPT Image 2,71,False
+72,Kimi K2.6,72,True
+73,Claude Opus 4.7,73,False
+74,Gemini Flash 3.1 TTS,74,False
+75,GPT-5.4-Cyber,75,Unknown
+76,EXAONE 4.5,76,True
+77,Muse Spark,77,False
+78,Claude Mythos Preview,78,Unknown
+79,GLM-5.1,79,True
+80,MolmoAct 2,80,True
+81,Qwen 3.6 Plus,43,False
+82,Qwen3.5-Omni-Flash,82,False
+83,Qwen3.5-Omni-Plus,82,False
+84,Composer 2,72,False
+85,MiMo-V2-Pro,85,False
+86,Nemotron 3 Super,86,True
+87,GPT-5.4,75,False
+88,GPT-5.4 Pro,75,False
+89,Gemini 3.0 Flash-lite,89,False
+90,SWE 1.6,90,False
+91,Qwen3.5-122B-A10B,91,True
+92,Qwen3.5-35B-A3B,92,True
+93,Grok 4.20,93,False
+94,Qwen3.5 397B-A17B,43,True
+95,Doubao-Seed-2.0 Pro,95,False
+96,GLM-5,96,True
+97,GPT-5.3-Codex-Spark,97,False
+98,Seedance 2.0,98,False
+99,GPT-5.3 Codex,99,False
+100,Kimi K2.5,72,True
+101,Qwen3-Coder-Next,43,True
+102,Qwen3-Max-Thinking,43,False
+103,K-EXAONE,40,True
+104,Solar Open 100B,104,True
+105,A.X K1,105,True
+106,VAETKI,106,True
+107,HyperCLOVA X SEED 32B Think,107,True
+108,MiniMax-M2.1,108,True
+109,GLM-4.7,109,True
+110,GPT-5.2 Codex,110,False
+111,GPT Image 1.5,111,False
+112,Nemotron 3-Nano-30B-A3B,112,True
+113,GPT-5.2,113,False
+114,GPT-5.2 Pro,114,False
+115,SIMA 2,115,False
+116,DeepSeekMath-V2,116,True
+117,Claude Opus 4.5,117,False
+118,Gemini 3 Pro Image (Nano Banana Pro),118,False
+119,Olmo 3,119,True
+120,GPT-5.1-Codex-Max,120,False
+121,Grok 4.1 Fast,121,False
+122,Gemini 3 Deep Think,122,False
+123,Gemini 3 Pro,123,False
+124,Grok 4.1,124,False
+125,P1-235B-A22B,125,True
+126,π0.6 (pi-0.6),126,False
+127,GPT-5.1,127,False
+128,GPT-5.1 Instant,127,False
+129,GPT-5.1-Codex,129,False
+130,Meta's Generative Ads Model (GEM),130,False
+131,Kaiju Large,131,False
+132,Kaiju Medium,131,False
+133,Kaiju Small,131,False
+134,Kimi K2 Thinking,134,True
+135,Tongyi DeepResearch,135,True
+136,MiniMax-M2,136,True
+137,Claude Haiku 4.5,137,False
+138,Veo 3.1,138,False
+139,Ling-1T,139,True
+140,GPT-5 Pro,140,False
+141,GLM-4.6,141,True
+142,Sora 2.0,142,False
+143,Claude Sonnet 4.5,143,False
+144,Gemini Robotics-ER 1.5,144,False
+145,Qwen3-VL-235B-A22B,125,True
+146,Qwen3-Omni-30B-A3B,146,True
+147,AgentFounder-30B,135,True
+148,Qwen3-Max,43,False
+149,LongCat-Flash,149,True
+150,Gemini 2.5 Flash Image (Nano Banana),150,False
+151,GPT-5,140,False
+152,GPT-5 mini,140,False
+153,GPT-5 nano,140,False
+154,Claude Opus 4.1,154,False
+155,gpt-oss-120b,155,True
+156,gpt-oss-20b,155,True
+157,Hierarchical Reasoning Model (HPM),157,False
+158,Qwen Image,158,True
+159,Gemini 2.5 Deep Think,159,False
+160,MindLink-72B,160,True
+161,GLM-4.5,109,True
+162,Qwen3-235B-A22B (Jul 2025),125,True
+163,Qwen3-235B-A22B-Thinking (Jul 2025),125,True
+164,Qwen3-Coder-480B-A35B,164,True
+165,EXAONE 4.0 (32B),165,True
+166,Gemini Embedding,166,False
+167,Kimi K2,134,True
+168,Grok 4 Heavy,168,False
+169,EXAONE Path 2.0,169,True
+170,Grok 4,168,False
+171,FGN,171,False
+172,Seed-1.6-Thinking,172,False
+173,Gemini 2.5 Pro (Jun 2025),173,False
+174,Qwen3 Embedding,174,True
+175,DeepSeek-R1 (May 2025),175,True
+176,Claude Opus 4,176,False
+177,Claude Sonnet 4,176,False
+178,Veo 3,178,False
+179,Imagen 4,179,False
+180,Seed1.5-VL,180,False
+181,Gemini 2.5 Pro (May 2025),173,False
+182,Qwen3-235B-A22B,125,True
+183,gpt-image-1,183,False
+184,π0.5 (pi-0.5),184,False
+185,Pangu Ultra,185,False
+186,Llama 4 Behemoth (preview),186,False
+187,Llama 4 Maverick,186,True
+188,Llama 4 Scout,186,True
+189,GPT-4o (Mar 2025),189,False
+190,Gemini 2.5 Pro (Mar 2025),173,False
+191,DeepSeek-V3 (Mar 2025),175,True
+192,Diffusion Renderer,192,True
+193,o1-pro,193,False
+194,ERNIE-4.5-VL-424B-A47B (文心大模型4.5),194,True
+195,EXAONE Deep 32B,195,True
+196,Cohere Command A,196,True
+197,Hunyuan-TurboS,197,False
+198,Mistral OCR,198,False
+199,QwQ-32B,199,True
+200,GPT-4.5,200,False
+201,Mercury,201,False
+202,Claude 3.7 Sonnet,202,False
+203,Grok 3,203,False
+204,o3-mini,204,False
+205,GPT-4o (Jan 2025),189,False
+206,Computer-Using Agent (CUA),206,False
+207,Doubao-1.5-pro,207,False
+208,Kimi k1.5,208,False
+209,DeepSeek-R1,175,True
+210,Eagle 2,210,True
+211,INTELLECT-MATH,211,True
+212,Stable Point Aware 3D (SPAR3D),212,True
+213,Eurus-2-7B-PRIME,211,True
+214,STORM-B/8,214,True
+215,DeepSeek-V3,175,True
+216,o3,216,False
+217,Veo 2,217,False
+218,Apollo 7B,218,False
+219,Gemini 2.0 Pro,219,False
+220,EXAONE 3.5 32B,195,True
+221,Sora Turbo,221,False
+222,Llama 3.3 70B,222,True
+223,Infinity,223,True
+224,NVILA 15B,224,True
+225,o1,193,False
+226,Amazon Nova Pro,226,False
+227,Fugatto 1,227,False
+228,GPT-4o (Nov 2024),189,False
+229,Suno v4,229,False
+230,Pixtral Large,230,True
+231,k0-math,231,False
+232,Gemini-Exp-1114,232,False
+233,SeedEdit,233,False
+234,Hunyuan-Large,234,True
+235,Doubao-pro,235,False
+236,Claude 3.5 Sonnet (October 2024),236,False
+237,NVLM-D 72B,237,True
+238,NVLM-H 72B,237,False
+239,NVLM-X 72B,237,False
+240,Yi-Lightning,240,False
+241,CHAI-1,241,True
+242,Llama-3.1-Nemotron-70B-Instruct,242,True
+243,RDT-1B,243,True
+244,Palmyra X 004,244,False
+245,GR-2,245,False
+246,Movie Gen Video,246,False
+247,Llama 3.2 11B,247,True
+248,PixelDance,248,False
+249,Telechat2-115B,249,True
+250,Oryx 34B,250,True
+251,Qwen2.5 Instruct (72B),160,True
+252,Qwen2.5-72B,160,True
+253,Qwen2.5-32B,160,True
+254,o1-mini,254,False
+255,o1-preview,255,False
+256,DeepSeek-V2.5,256,True
+257,AlphaProteo,257,False
+258,Harrison.rad.1,258,False
+259,Hunyuan Turbo,259,False
+260,GLM-4-Plus,260,False
+261,Hairuo,261,False
+262,Jamba 1.5-Large,262,True
+263,Grok-2,263,False
+264,Table Tennis Agent,264,False
+265,GPT-4o (Aug 2024),189,False
+266,LLaVA-OV-72B,266,True
+267,AFM-on-device,267,False
+268,AFM-server,267,False
+269,Mistral Large 2,230,True
+270,Llama 3.1-405B,270,True
+271,GPT-4o mini,271,False
+272,DeepL LLM,272,False
+273,Mathstral,273,True
+274,SenseChat 5.5,274,False
+275,Ernie 4.0 Turbo,275,False
+276,ESM3 (98B),276,False
+277,Cambrian-1-34B,277,True
+278,Claude 3.5 Sonnet,278,False
+279,DeepSeek-Coder-V2 236B,279,True
+280,Nemotron-4 340B,280,True
+281,OpenVLA,281,True
+282,Qwen2-72B,266,True
+283,ALLaM adapted 70B,281,False
+284,GLM-4 (0520),284,False
+285,Octo-Base,285,True
+286,GPT-4o,189,False
+287,Yi-Large,287,False
+288,AlphaFold 3,288,True
+289,VILA1.5-13B,289,True
+290,GenCast,290,True
+291,Llama 3-70B,291,True
+292,Reka Core,292,False
+293,GPT-4 Turbo (Apr 2024),293,False
+294,ReALM,294,False
+295,DBRX,295,True
+296,MM1-30B,296,False
+297,ManiGaussian,297,True
+298,Inflection-2.5,298,False
+299,Aramco Metabrain AI,299,False
+300,Claude 3 Opus,300,False
+301,Claude 3 Sonnet,300,False
+302,Mistral Large,302,False
+303,MegaScale (Production),303,False
+304,Stable Diffusion 3,304,False
+305,Gemini 1.5 Pro,305,False
+306,Sora,306,False
+307,Aya,307,True
+308,Qwen1.5-72B,308,True
+309,Qwen-VL-Max,309,False
+310,AlphaGeometry,310,True
+311,Kimi Explorer,311,False
+312,Palmyra X 003,312,False
+313,CoRe,313,False
+314,GQA-8-XXL,314,False
+315,nekomata-14b,315,True
+316,Gemini Nano-1,316,False
+317,Gemini Nano-2,316,False
+318,CogAgent,318,True
+319,FunSearch,319,True
+320,VILA-13B,320,True
+321,Mixtral 8x7B,321,True
+322,W.A.L.T,322,False
+323,SeamlessM4T,323,True
+324,Llama Guard,281,True
+325,Gemini 1.0 Pro,325,False
+326,Gemini 1.0 Ultra,325,False
+327,Mamba-24M (SC09),327,False
+328,Qwen-72B,328,True
+329,GNoME for crystal discovery,329,False
+330,PPLX-70B-Online,281,False
+331,Inflection-2,331,False
+332,Claude 2.1,332,False
+333,AndesGPT,333,False
+334,Nemotron-3-8B,334,True
+335,GraphCast,335,True
+336,Qwen-Audio-Chat,336,True
+337,SPHINX (Llama 2 13B),337,True
+338,Volcano 13B,338,True
+339,MultiBand Diffusion,339,True
+340,RoFormer,340,False
+341,OmniVec,341,False
+342,mPLUG-Owl2,281,True
+343,CogVLM-17B,318,True
+344,GPT-4 Turbo (Nov 2023),293,False
+345,LLaVA 1.5,338,True
+346,Grok-1,346,True
+347,BLUUMI,347,True
+348,RT-Trajectory,348,False
+349,Cohere Embed,349,False
+350,Yi-34B,277,True
+351,Skywork-13B,351,True
+352,ChatGLM3-6B,352,True
+353,CODEFUSION (Python),353,False
+354,DiT-XL/2 + CADS,354,False
+355,DALL·E 3,355,False
+356,ERNIE 4.0,356,False
+357,PaLI-3,357,False
+358,RT-2-X,357,False
+359,Ferret (13B),338,True
+360,RoseTTAFold All-Atom (RFAA),360,True
+361,FinGPT-13B,337,True
+362,CTM (CIFAR-10),362,True
+363,Amazon Titan,363,False
+364,GPT-3.5 Turbo Instruct,364,False
+365,Show-1,365,True
+366,GPT-4V,366,False
+367,AlphaMissense,367,False
+368,Robot Parkour,368,False
+369,Falcon-180B,369,True
+370,Swift,370,False
+371,Jais,371,True
+372,PeptideBERT,372,True
+373,Qwen-VL,373,True
+374,GGNN,374,False
+375,RT-2,357,False
+376,AudioLM,376,False
+377,GPT3-2.7B (FlashAttention-2),377,False
+378,Llama 2-70B,281,True
+379,Llama 2-7B,281,True
+380,Claude 2,332,False
+381,InternLM,381,False
+382,xTrimoPGLM -100B,382,False
+383,Pangu-Weather,383,True
+384,Stable Diffusion XL (SDXL),384,True
+385,ERNIE 3.5,385,False
+386,HyenaDNA,386,True
+387,GPT-3.5 Turbo,364,False
+388,GPT-4 (Jun 2023),366,False
+389,MusicGen,389,True
+390,LTM-1,390,False
+391,DPO on Pythia-2.8B,391,False
+392,PaLI-X,357,False
+393,Goat-7B,393,True
+394,CodeT5+,394,True
+395,ONE-PEACE,395,True
+396,CoEdiT-xxl,294,True
+397,Med-PaLM 2,319,False
+398,InstructBLIP,338,True
+399,PaLM 2,319,False
+400,ImageBind,400,True
+401,StarCoder,401,True
+402,Agile Soccer Robot,402,False
+403,LLaVA,338,True
+404,DINOv2,404,True
+405,Incoder-6.7B,405,True
+406,Segment Anything Model,400,True
+407,BloombergGPT,407,False
+408,VideoMAE V2,408,True
+409,SigLIP 400M,409,True
+410,Firefly,410,False
+411,Gen-2,411,False
+412,PanGu-Σ,412,False
+413,Falcon-40B,369,True
+414,GPT-4 (Mar 2023),366,False
+415,LEP-AD,415,False
+416,Claude,416,False
+417,PaLM-E,417,False
+418,AudioGen,418,True
+419,DiT-XL/2,354,True
+420,LLaMA-65B,420,True
+421,BASIC-L + Lion,421,False
+422,ViT-22B,422,False
+423,ProteinDT,423,True
+424,Gen-1,424,False
+425,BLIP-2 (Q-Former),425,True
+426,DDPM-IP (CelebA),426,True
+427,MusicLM,323,False
+428,Ankh_large,428,True
+429,Nucleotide Transformer,429,True
+430,DreamerV3,430,False
+431,VALL-E,431,False
+432,Hybrid H3-2.7B,432,True
+433,CaLM,433,False
+434,RT-1,434,True
+435,TranceptEve,435,False
+436,Vega v2,436,False
+437,DeepNash,437,False
+438,ALM 1.0,438,False
+439,DiT-XL/2 + Discriminator Guidance,354,False
+440,Discriminator Guidance,354,True
+441,CICERO,441,True
+442,AR-LDM,354,False
+443,Fusion in Encoder,443,False
+444,Galactica,444,True
+445,EVA-01,445,True
+446,AltCLIP_M9,446,True
+447,InternImage,447,True
+448,Mogrifier RLSTM (WT2),448,False
+449,mT0-13B,307,True
+450,eDiff-I,450,False
+451,EnCodec,451,True
+452,Flan-PaLM 540B,417,False
+453,LMSI-Palm,417,False
+454,U-PaLM (540B),417,False
+455,Diplodocus,455,True
+456,GenSLM,456,True
+457,AlphaTensor,457,False
+458,Phenaki,458,False
+459,DiffDock,459,True
+460,Make-A-Video,460,False
+461,Whisper,461,True
+462,PaLI,462,False
+463,SauTech,463,False
+464,BEIT-3,464,True
+465,BlenderBot 3,465,True
+466,GLM-130B,466,True
+467,AlexaTM 20B,467,False
+468,OmegaPLM,468,False
+469,ESM2-15B,469,True
+470,BLOOM-176B,347,True
+471,NLLB,471,True
+472,CodeT5-large,472,True
+473,Minerva (540B),417,False
+474,ProGen2-xlarge,474,True
+475,Parti,475,False
+476,CoCa,476,False
+477,MetaLM,477,False
+478,DITTO,478,False
+479,Diffusion-GAN,479,True
+480,CogVideo,480,True
+481,GPT-2 Medium (FlashAttention),481,True
+482,Tranception,435,True
+483,Imagen,483,False
+484,SimCSE,484,True
+485,Gato,485,False
+486,UL2,357,True
+487,DeBERTaV3large + KEAR,487,False
+488,OPT-175B,465,True
+489,Flamingo,489,False
+490,Sparse all-MLP,490,False
+491,XMC-GAN,491,False
+492,Stable Diffusion (LDM-KL-8-G),354,True
+493,BERT-RBP,493,True
+494,DALL·E 2,494,False
+495,PaLM (540B),417,False
+496,Chinchilla,489,False
+497,Make-A-Scene,497,False
+498,"Segatron-XL large, M=384 + HCP",498,False
+499,GPT-3.5 (davinci-002),499,False
+500,ViT-G (model soup),500,True
+501,MegaSyn,501,False
+502,Statement Curriculum Learning,502,False
+503,DeepNet,503,False
+504,PolyCoder,504,True
+505,FourCastNet,505,False
+506,ST-MoE,506,False
+507,Midjourney V1,507,False
+508,LaMDA,508,False
+509,ProteinBERT,509,True
+510,GPT-NeoX-20B,510,True
+511,MaskGIT (ImageNet),511,Unknown
+512,RETRO-7B,512,False
+513,AlphaCode,513,False
+514,InstructGPT 1.3B,514,False
+515,InstructGPT 175B,514,False
+516,InstructGPT 6B,514,False
+517,OntoProtein,517,True
+518,AbLang (heavy sequences),518,True
+519,data2vec (language),519,True
+520,data2vec (speech),519,True
+521,data2vec (vision),519,True
+522,Detic,522,True
+523,ERNIE-ViLG,523,False
+524,ERNIE 3.0 Titan,524,False
+525,LDM-1.45B,354,True
+526,XGLM-7.5B,526,True
+527,Contriever,341,True
+528,LongT5,528,True
+529,GLaM,529,False
+530,Gopher (280B),530,False
+531,Student of Games,531,False
+532,T-NLRv5 XXL,532,False
+533,NÜWA,533,False
+534,Florence,534,False
+535,BASIC-L,535,False
+536,Swin Transformer V2 (SwinV2-G),536,True
+537,AliceMind-MMU,537,False
+538,ViT-G/14 (LiT),408,False
+539,Masked Autoencoders ViT-H,400,True
+540,CodeT5-base,540,True
+541,Projected GAN,541,True
+542,S4,542,True
+543,EfficientZero,543,False
+544,Eve,544,False
+545,base LM+GNN+kNN,545,True
+546,Yuan 1.0,546,False
+547,Megatron-Turing NLG 530B,547,False
+548,AlphaFold-Multimer,367,True
+549,Turing ULRv5,549,False
+550,TrOCR,550,True
+551,PLATO-XL,551,True
+552,HyperCLOVA 204B,552,False
+553,PermuteFormer,553,False
+554,MEB,554,False
+555,FLAN 137B,508,False
+556,XLMR-XXL,556,True
+557,DNABERT,493,True
+558,Jurassic-1-Jumbo,558,False
+559,Zidong Taichu,559,True
+560,W2v-BERT,323,False
+561,YOLOX-X,561,True
+562,6-Act Tether,562,True
+563,SEER,563,True
+564,GOAT,564,False
+565,HuBERT,565,True
+566,Codex,566,False
+567,ERNIE 3.0,567,True
+568,Adaptive Input Transformer + RD,568,False
+569,Fold2Seq,569,False
+570,EfficientNetV2-XL,570,True
+571,StyleGAN3-R,571,True
+572,StyleGAN3-T,571,True
+573,ALIGN,573,False
+574,Denoising Diffusion Probabilistic Models (LSUN Bedroom),574,True
+575,DeBERTa,575,True
+576,CoAtNet,576,False
+577,EMDR,577,True
+578,ViT-G/14,408,False
+579,ByT5-XXL,579,True
+580,CogView,580,True
+581,Transformer local-attention (NesT-B),581,True
+582,MedBERT,582,False
+583,ADM,583,True
+584,ProtBERT-BFD,517,True
+585,ProtT5-XL-U50,585,True
+586,PLUG,586,False
+587,Unicorn,314,True
+588,Generative BST,588,True
+589,M6-T,589,False
+590,Meta Pseudo Labels,590,False
+591,SRU++ Large,591,True
+592,Rational DQN Average,592,False
+593,MSA Transformer,593,True
+594,DLWP,594,False
+595,top-down frozen classifier,595,False
+596,DeiT-B,596,True
+597,Switch,597,True
+598,BigSSL,598,False
+599,CLIP (ResNet-50),446,True
+600,CLIP (ViT L/14@336px),446,True
+601,DALL-E,601,False
+602,ERNIE-Doc (247M),602,True
+603,CT-MoS (WT2),603,False
+604,DensePhrases,604,True
+605,VQGAN + CLIP,605,True
+606,ESM1b,606,True
+607,CPM-Large,607,True
+608,AlphaFold 2,367,True
+609,KEPLER,609,False
+610,ViT-Base/32,400,True
+611,ViT-Huge/14,400,True
+612,wave2vec 2.0 LARGE,612,True
+613,German ELECTRA Large,613,True
+614,Conformer + Wav2vec 2.0 + Noisy Student,614,False
+615,mT5-XXL,307,True
+616,LUKE,484,True
+617,ProBERTa,617,True
+618,ERNIE-GEN (large),618,True
+619,DeLighT,619,False
+620,EfficientDet,620,True
+621,Hopfield Networks (2020),621,True
+622,SemExp,622,True
+623,GShard (dense),623,False
+624,GPT-3 175B (davinci),514,False
+625,DETR,625,True
+626,Retrieval-Augmented Generator,626,True
+627,Conformer,627,False
+628,ContextNet,628,False
+629,NAS+ESS (23M),629,False
+630,UnifiedQA,314,True
+631,Once for All,631,True
+632,Go-explore,632,False
+633,CURL,633,True
+634,Agent57,634,False
+635,MetNet,635,False
+636,ELECTRA,636,True
+637,Tensor-Transformer(1core)+PN (WT103),637,True
+638,Routing Transformer (WT-103),638,True
+639,TransformerXL + spectrum control,639,False
+640,TCAN (WT2),640,False
+641,Feedback Transformer,641,False
+642,FFN SwiGLU,642,False
+643,SimCLR,643,True
+644,Turing-NLG,644,False
+645,ALBERT-xxlarge,645,True
+646,Perceiver IO (optical flow),646,False
+647,TaLK Convolution,647,False
+648,Theseus 6/768,341,True
+649,Meena,649,False
+650,ContextNet + Noisy Student,650,False
+651,AlphaFold,651,False
+652,Big Transfer (BiT-L),652,False
+653,DD-PPO,639,False
+654,OpenAI Five,654,False
+655,OpenAI Five Rerun,655,False
+656,MMLSTM (PTB),656,False
+657,MMLSTM (WT-2),656,False
+658,StarGAN v2,658,True
+659,StyleGAN2,659,True
+660,Transformer-XL DeFINE (141M),660,False
+661,Photo-Geometric Autoencoder,661,True
+662,MuZero,662,False
+663,Transformer - LibriVox + Decoding/Rescoring,663,True
+664,MoCo,664,True
+665,Noisy Student (L2),665,False
+666,CamemBERT,666,True
+667,Sandwich Transformer,667,False
+668,XLM-RoBERTa,668,True
+669,Base LM + kNN LM + Continuous Cache,669,False
+670,AlphaStar,670,False
+671,BART-large,671,True
+672,T5-11B,314,True
+673,T5-3B,314,True
+674,M4-50B,674,False
+675,AlphaX-1,675,False
+676,DistilBERT,676,True
+677,ALBERT,645,True
+678,Adaptive Inputs + LayerDrop,678,True
+679,Megatron-BERT,679,False
+680,Megatron-LM (1.2B),679,False
+681,Megatron-LM (8.3B),679,False
+682,"Mogrifier (d2, MoS2, MC) + dynamic eval",682,False
+683,UDSMProt,683,True
+684,trRosetta,684,True
+685,EN^2AS with performance reward,685,False
+686,Pluribus,686,False
+687,BigBiGAN,687,True
+688,RoBERTa Large,484,True
+689,Walking Minotaur robot,689,False
+690,LaNet-L (CIFAR-10),690,True
+691,PG-SWGAN,691,False
+692,FixRes ResNeXt-101 WSL,692,True
+693,Char-CNN-BiLSTM,693,False
+694,AWD-LSTM + MoS + Partial Shuffled,694,True
+695,Transformer-XL Large + Phrase Induction,695,False
+696,XLM,696,True
+697,XLNet,697,True
+698,DLRM-2020,698,False
+699,EfficientNet-L2,699,True
+700,CPC v2,700,False
+701,AWD-LSTM-DRILL + dynamic evaluation† (WT2),701,True
+702,RaptorX-Contact,702,False
+703,ResNeXt-101 Billion-scale,703,True
+704,Neuro-Symbolic Concept Learner,704,False
+705,MuseNet,705,False
+706,BERT-Large-CAS (PTB+WT2+WT103),706,False
+707,Transformer-XL + RMS dynamic eval,707,False
+708,True-Regularization+Finetune+Dynamic-Eval,708,False
+709,WeNet (Penn Treebank),709,False
+710,Cross-lingual alignment,710,True
+711,SciBERT,423,True
+712,NMT Transformer 437M,712,False
+713,KataGo,713,True
+714,GPT-2 (1.5B),714,True
+715,SDE,715,False
+716,Hanabi 4 player,716,False
+717,MT-DNN,717,True
+718,Transformer-XL (257M),695,True
+719,Transformer ELMo,719,False
+720,StyleGAN,720,True
+721,SPN (ImageNet 128),721,False
+722,GPipe (Transformer),722,Unknown
+723,Multi-cell LSTM,723,False
+724,Fine-tuned-AWD-LSTM-DOC (fin),724,False
+725,Mesh-TensorFlow Transformer 2.9B (translation),725,False
+726,Mesh-TensorFlow Transformer 4.9B (language),725,False
+727,MemoReader,727,False
+728,TrellisNet,728,False
+729,BERT-Large,341,True
+730,MetaMimic,730,Unknown
+731,Transformer (Adaptive Input Embeddings) WT103,545,True
+732,LSTM+NeuralCache,732,False
+733,"AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)",733,False
+734,Transformer + Simple Recurrent Unit,734,False
+735,NetSurfP-2.0,735,False
+736,(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),736,True
+737,Big Transformer for Back-Translation,737,True
+738,AWD-LSTM-MoS+PDR + dynamic evaluation (WT2),738,False
+739,Big-Little Net,739,True
+740,Big-Little Net (speech),739,True
+741,FTW (For The Win),741,False
+742,MobileNetV2,742,Unknown
+743,Relational Memory Core,743,False
+744,GPT-1,744,True
+745,aLSTM(depth-2)+RecurrentPolicy (WT2),745,False
+746,Dropout-LSTM+Noise(Bernoulli) (WT2),746,False
+747,ResNeXt-101 32x48d,747,True
+748,YOLOv3,748,False
+749,4 layer QRNN (h=2500),749,False
+750,Chinese - English translation,750,Unknown
+751,TCN (P-MNIST),639,Unknown
+752,DeepLabV3+,752,Unknown
+753,IMPALA,753,False
+754,ELMo,710,Unknown
+755,QRNN,755,False
+756,T-DMCA,756,False
+757,AlphaZero,757,False
+758,DL scaling Image,758,False
+759,DL scaling LM,758,False
+760,DL scaling speech,758,False
+761,TriNet,761,Unknown
+762,"AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",762,False
+763,VQ-VAE,763,False
+764,DCN+,764,False
+765,Fraternal dropout + AWD-LSTM 3-layer (WT2),765,False
+766,S-Norm,766,Unknown
+767,PhraseCond,767,Unknown
+768,ProgressiveGAN,768,Unknown
+769,AlphaGo Master,769,False
+770,AlphaGo Zero,769,False
+771,Rainbow DQN,771,False
+772,AWD-LSTM+WT+Cache+IOG (WT2),772,False
+773,LSTM + dynamic eval,773,False
+774,ISS,774,False
+775,PyramidNet,775,True
+776,SENet (ImageNet),776,Unknown
+777,GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2),777,False
+778,Libratus,778,False
+779,NeuMF (Pinterest),779,Unknown
+780,EI-REHN-1000D,780,False
+781,OpenAI TI7 DOTA 1v1,781,Unknown
+782,AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2),782,False
+783,RetinaNet-R101,783,Unknown
+784,RetinaNet-R50,783,Unknown
+785,GSM,785,Unknown
+786,ConvS2S (ensemble of 8 models),786,Unknown
+787,NASNet-A,787,Unknown
+788,PSPNet,788,Unknown
+789,AWD-LSTM,789,False
+790,JFT,790,Unknown
+791,DeepLoc,791,False
+792,ShuffleNet v1,792,Unknown
+793,NoisyNet-Dueling,793,False
+794,DeepLabV3,794,Unknown
+795,HRA,795,Unknown
+796,Transformer,796,False
+797,EDSR,797,Unknown
+798,Reading Twice for NLU,798,Unknown
+799,PointNet++,799,Unknown
+800,Inflated 3D ConvNet,800,Unknown
+801,SRGAN,801,False
+802,Mnemonic Reader,802,Unknown
+803,DeepLab (2017),803,Unknown
+804,MobileNet,804,Unknown
+805,WGAN-GP,805,False
+806,Mask R-CNN,806,Unknown
+807,Prototypical networks,807,Unknown
+808,DnCNN,808,Unknown
+809,MoE-Multi,809,False
+810,OR-WideResNet,810,Unknown
+811,DeepStack,811,Unknown
+812,YOLOv2,812,True
+813,EnhanceNet,813,True
+814,3DMM-CNN,814,True
+815,HR-ResNet101,815,True
+816,GAN-Advancer,816,False
+817,Elastic weight consolidation,817,Unknown
+818,PointNet,818,Unknown
+819,Image-to-image cGAN,819,Unknown
+820,PolyNet,820,Unknown
+821,DAC-CSR,821,False
+822,ResNeXt-101 (64×4d),822,True
+823,ResNeXt-50,822,True
+824,DTN (Domain Transfer Network),824,False
+825,DLDL (PASCAL),825,True
+826,BIDAF,826,True
+827,NAS with base 8 and shared embeddings,827,False
+828,NASv3 (CIFAR-10),827,Unknown
+829,VD-LSTM+REAL Large,829,False
+830,SPIDER2,830,True
+831,GAWWN,831,False
+832,Xception,832,Unknown
+833,GNMT,833,False
+834,Pointer Sentinel-LSTM (medium),834,False
+835,Wide Residual Network,835,Unknown
+836,ResNet-1001,836,Unknown
+837,ResNet-200,836,False
+838,Youtube recommendation model,838,Unknown
+839,MS-ensemble-speech-recognition,839,False
+840,WaveNet,840,Unknown
+841,LF-MMI,841,False
+842,DenseNet-264,842,True
+843,SimpleNet,843,Unknown
+844,Character-enriched word2vec,844,Unknown
+845,CCL,845,False
+846,R-FCN,846,Unknown
+847,Segmental RNN,847,False
+848,CMS-RCNN,848,False
+849,PixelCNN,849,Unknown
+850,LRR-4X,848,True
+851,Gated HORNN (3rd order),851,False
+852,Dueling DQN,852,False
+853,Template Adaptation,853,False
+854,Named Entity Recognition model,854,Unknown
+855,Double DQN,855,False
+856,SqueezeNet,856,Unknown
+857,Inception-ResNet-V2,857,Unknown
+858,Inceptionv4,857,Unknown
+859,A3C FF hs,859,Unknown
+860,AlphaGo Lee,860,False
+861,"Variational (untied weights, MC) LSTM (Large)",861,False
+862,Advantage Learning,862,Unknown
+863,ResNet-101 (ImageNet),815,True
+864,ResNet-110 (CIFAR-10),815,Unknown
+865,ResNet-152 (ImageNet),815,Unknown
+866,SSD,848,True
+867,Inception v3,867,Unknown
+868,Netflix Recommender System,868,Unknown
+869,3DDFA,869,False
+870,Multi-scale Dilated CNN,870,Unknown
+871,SAF R-CNN,848,False
+872,AlphaGo Fan,860,False
+873,Deep Deterministic Policy Gradients,873,Unknown
+874,BPE,874,Unknown
+875,DCNN,875,False
+876,Deep CNN + COTS,876,False
+877,CompACT-Deep,877,False
+878,BatchNorm,878,Unknown
+879,YOLO,879,Unknown
+880,CFSS,880,True
+881,Faster R-CNN,881,True
+882,U-Net,882,True
+883,Fast R-CNN,883,Unknown
+884,TC-DNN-BLSTM-DNN,884,False
+885,genCNN + dyn eval,885,False
+886,DQN-2015,886,Unknown
+887,TRPO,887,False
+888,"MSRA (C, PReLU)",888,Unknown
+889,VGG-Face,853,False
+890,ADAM (CIFAR-10),890,False
+891,Fractional Max-Pooling,891,Unknown
+892,SNM-skip,892,Unknown
+893,TA-CNN,893,False
+894,Cascaded LNet-ANet,894,Unknown
+895,Fully Convolutional Networks,895,Unknown
+896,SC-NLM,896,Unknown
+897,LRCN,897,Unknown
+898,Spatially-Sparse CNN,898,Unknown
+899,Deeply-supervised nets,899,Unknown
+900,GoogLeNet / InceptionV1,878,Unknown
+901,SPN-4+KN5,901,False
+902,Seq2Seq LSTM,902,Unknown
+903,VGG16,848,Unknown
+904,VGG19,848,Unknown
+905,RNNsearch-50*,905,Unknown
+906,NPD,906,True
+907,ACF-WIDER,907,False
+908,SmooCT,908,Unknown
+909,DeepFace,909,Unknown
+910,Multiresolution CNN,910,Unknown
+911,RNN-WER,911,Unknown
+912,Fragment embedding,912,Unknown
+913,SPPNet,913,Unknown
+914,GANs,914,Unknown
+915,Two-stream ConvNets for action recognition,915,Unknown
+916,GRUs,916,Unknown
+917,AdaRNN,917,Unknown
+918,Dropout: SVHN,918,False
+919,Paragraph Vector,919,Unknown
+920,HyperNEAT,920,Unknown
+921,GloVe (32B),921,Unknown
+922,GloVe (6B),921,Unknown
+923,OverFeat,923,Unknown
+924,Image generation,924,Unknown
+925,DQN,925,Unknown
+926,Network in Network,926,Unknown
+927,RNN for 1B words,927,Unknown
+928,DeViSE,928,Unknown
+929,TransE,929,Unknown
+930,Visualizing CNNs,930,Unknown
+931,R-CNN (T-net),931,Unknown
+932,Word2Vec (large),932,Unknown
+933,Word2Vec (small),932,Unknown
+934,RCTM,934,Unknown
+935,RNTN,935,False
+936,Hierarchical Scene Labeling (Stanford Background),936,False
+937,Multilingual DNN,937,Unknown
+938,ReLU-Speech,938,Unknown
+939,Selective Search,939,Unknown
+940,PreTrans-3L-250H,940,Unknown
+941,DistBelief NNLM,941,Unknown
+942,DNN EM segmentation,942,False
+943,DistBelief Speech,943,Unknown
+944,DistBelief Vision,943,Unknown
+945,Bayesian automated hyperparameter tuning,945,Unknown
+946,RNN+LDA+KN5+cache,946,False
+947,AlexNet,947,Unknown
+948,LSTM LM,948,Unknown
+949,Context-dependent RNN,949,Unknown
+950,Unsupervised High-level Feature Learner,950,Unknown
+951,Dropout (CIFAR),951,False
+952,Dropout (ImageNet),951,False
+953,Dropout (MNIST),951,False
+954,Dropout (TIMIT),951,False
+955,NLP from scratch,955,Unknown
+956,Adaptive Subgrad,956,Unknown
+957,CNN committee (traffic sign),957,False
+958,CNN Committee (MNIST),958,False
+959,CNN Committee (NIST),958,False
+960,High Performance CNN (NORB),960,False
+961,Recursive Neural Network,961,Unknown
+962,Cross-Lingual POS Tagger,962,Unknown
+963,Vector Space Model,963,Unknown
+964,Deep Autoencoders,964,Unknown
+965,Deep rectifier networks,965,Unknown
+966,RNN LM,966,Unknown
+967,YouTube Video Recommendation System,967,Unknown
+968,Pooling CNN (Caltech 101),968,False
+969,Pooling CNN (NORB),968,False
+970,ReLU (LFW),970,Unknown
+971,ReLU (NORB),970,Unknown
+972,iCCCP,972,False
+973,Feedforward NN,973,Unknown
+974,Stacked Denoising Autoencoders,974,Unknown
+975,Super-vector coding,975,Unknown
+976,LCNP LabelMe,976,Unknown
+977,LCNP MNIST,976,Unknown
+978,LCNP NORB,976,Unknown
+979,BellKor 2007,979,Unknown
+980,Two Stage Feature Extraction (MNIST),980,False
+981,MatrixFac for Recommenders,981,Unknown
+982,BellKor 2008,982,Unknown
+983,BellKor 2009,983,Unknown
+984,BigChaos OptiBlend,984,Unknown
+985,Pragmatic Theory solution (Netflix 2009),985,Unknown
+986,GPU DBNs,986,Unknown
+987,RBM Image Classifier,987,Unknown
+988,BP-DBN,988,False
+989,GNN,989,True
+990,HLBL,990,Unknown
+991,BigChaos 2008,984,Unknown
+992,Sparse digit recognition SVM,992,Unknown
+993,Deep Multitask NLP Network,993,Unknown
+994,Denoising Autoencoders,994,Unknown
+995,BLSTM for handwriting (2),995,Unknown
+996,Enhanced Neighborhood-Based Filtering,996,Unknown
+997,BLSTM for handwriting (1),997,Unknown
+998,KN-LM,998,Unknown
+999,SB-LM,998,Unknown
+1000,λ-WASP,1000,Unknown
+1001,Greedy layer-wise DNN training,1001,Unknown
+1002,Local Binary Patterns for facial recognition,1002,Unknown
+1003,Deep Belief Nets,1003,Unknown
+1004,Dimensionality Reduction,1004,Unknown
+1005,SVM-CNN,1005,False
+1006,Spatial Pyramid Matching,1006,Unknown
+1007,Crazy Stone,1007,False
+1008,FAST,1008,Unknown
+1009,TFE SVM,1009,Unknown
+1010,RankNet,1010,False
+1011,Histograms of Oriented Gradients,1011,Unknown
+1012,Hierarchical LM,1012,Unknown
+1013,LMICA,1013,Unknown
+1014,Invariant CNN,1014,Unknown
+1015,NPLM (AP News),1015,Unknown
+1016,NPLM (Brown),1015,Unknown
+1017,LDA,1017,Unknown
+1018,Statistical Shape Constellations,1018,Unknown
+1019,Thumbs Up?,1019,Unknown
+1020,Decision tree (classification),1020,Unknown
+1021,Gradient Boosting Machine,1021,Unknown
+1022,Immediate trihead,1022,Unknown
+1023,Neural LM,1023,Unknown
+1024,PoE MNIST,1024,Unknown
+1025,IBM Model 4,1025,Unknown
+1026,RECONTRA-categorized,1026,Unknown
+1027,RECONTRA-uncategorized,1026,Unknown
+1028,LSTM with forget gates,1028,Unknown
+1029,LeNet-5,1029,Unknown
+1030,LSTM,1030,Unknown
+1031,Bidirectional RNN,1031,Unknown
+1032,Deep Blue,1032,False
+1033,SOM-CNN,1033,Unknown
+1034,AdaBoost.M2 Digit Recognition,1034,Unknown
+1035,System 11,1035,Unknown
+1036,MUSIC perceptron,1036,Unknown
+1037,LISSOM,1037,Unknown
+1038,Support Vector Machines,1038,Unknown
+1039,JPMAX,1039,Unknown
+1040,Mixture of linear models,1040,Unknown
+1041,NeuroChess,1041,Unknown
+1042,Predictive Coding NN,1042,Unknown
+1043,GroupLens,1043,Unknown
+1044,Ceramic-MLP,1044,Unknown
+1045,ANN Eye Tracker,1045,Unknown
+1046,Siamese-TDNN,1046,Unknown
+1047,IBM-5,1047,Unknown
+1048,Boosting,1048,Unknown
+1049,Cancer drug mechanism prediction,1049,Unknown
+1050,Golem,1050,Unknown
+1051,TD-Gammon,1051,Unknown
+1052,Weight Decay,1052,Unknown
+1053,RAAM,1053,Unknown
+1054,ISR network,1054,Unknown
+1055,SexNet classification,1055,Unknown
+1056,SexNet compression,1055,Unknown
+1057,Bankruptcy-NN,1057,Unknown
+1058,NETtalk reimplementation,1058,Unknown
+1059,Zip CNN,1059,Unknown
+1060,Handwritten digit recognition network,1060,Unknown
+1061,Speaker-independent vowel classification,1061,Unknown
+1062,Invariant image recognition,1062,Unknown
+1063,Truck backer-upper,1063,Unknown
+1064,MLP baggage detector,1064,Unknown
+1065,Q-learning,1065,Unknown
+1066,MLN-ASR,1066,Unknown
+1067,Latent semantic analysis,1067,False
+1068,Translation-invariant MLP,1068,Unknown
+1069,NetTalk (dictionary),1002,Unknown
+1070,NetTalk (transcription),1002,Unknown
+1071,Optimized Multi-Scale Edge Detection,517,Unknown
+1072,MLP with back-propagation,1072,Unknown
+1073,Distributed representation NN,1073,Unknown
+1074,Error Propagation,1074,Unknown
+1075,Hierarchical Cognitron,1075,Unknown
+1076,ASE+ACE,517,Unknown
+1077,Hopfield network,1077,Unknown
+1078,Kohonen network,1078,Unknown
+1079,Neocognitron,1079,Unknown
+1080,Transfer Learning,1080,False
+1081,Cognitron,1081,Unknown
+1082,Piecewise linear model,1082,Unknown
+1083,Decision tree adaline,1083,Unknown
+1084,Boxes (pole),1084,Unknown
+1085,GLEE,1084,Unknown
+1086,LTE speaker verification system,1086,Unknown
+1087,Heuristic Reinforcement Learning,1087,Unknown
+1088,Print Recognition Logic,1088,Unknown
+1089,MADALINE I,1089,Unknown
+1090,Linear Decision Functions,1090,Unknown
+1091,ADALINE,1091,Unknown
+1092,Perceptron (1960),1092,Unknown
+1093,Pattern recognition and reading by machine,1093,Unknown
+1094,Samuel Neural Checkers,1094,Unknown
+1095,Pandemonium (morse),1095,Unknown
+1096,Perceptron Mark I,1096,Unknown
+1097,Self Organizing System,1097,Unknown
+1098,Sequence-based pattern recognition,1098,Unknown
+1099,Genetic algorithm,1099,Unknown
+1100,SNARC,1100,Unknown
+1101,Theseus,1101,Unknown

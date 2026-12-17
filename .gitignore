@@ -9,4 +9,5 @@ __pycache__/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+results/*/*_layout_check.*
 .venv/

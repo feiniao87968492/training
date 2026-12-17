@@ -1,0 +1,21 @@
+term,coefficient_original_predictor_units,odds_ratio,lower_95,upper_95,bootstrap_resamples,reference
+numeric__log_parameters,0.0469933320118,1.04811502024,0.942436451846,1.19652359057,200,Domain=Language; organization=Industry only; openness=False
+numeric__log_compute,0.0267961199606,1.02715836433,0.959265936169,1.13322172173,200,Domain=Language; organization=Industry only; openness=False
+numeric__year_5,-0.263436668763,0.768406285019,0.64688854028,0.844064606038,200,Domain=Language; organization=Industry only; openness=False
+numeric__missingindicator_log_parameters,0.60558726568,1.8323279563,1.07824750357,2.61350298669,200,Domain=Language; organization=Industry only; openness=False
+numeric__missingindicator_log_compute,-3.05475088207,0.0471344613473,0.015555377374,0.0716122741683,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Vision,0.0216148794393,1.02185017317,0.698977180601,1.53251844896,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Multimodal,1.1220538468,3.07115541293,0.920482527506,7.25822130583,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Image generation,-0.491301315378,0.611829692529,0.527435763857,0.73032020226,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Games,-0.0410916975303,0.959741120022,0.659975581584,1.32275296805,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Biology,-0.525354520236,0.59134568319,0.511781623763,0.722815623415,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Speech,-0.174879613935,0.83955808578,0.649520571617,1.11262893501,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Robotics,-0.204370793821,0.81516005883,0.688813163574,0.980602924266,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Other,-0.808337672002,0.445598181228,0.36229388779,0.595280335602,200,Domain=Language; organization=Industry only; openness=False
+categorical__domain_group_Unknown,0.0468943414436,1.04801127187,0.966764921252,1.18299891669,200,Domain=Language; organization=Industry only; openness=False
+categorical__organization_group_Academia only,-0.659785004453,0.516962467173,0.372079728855,0.679553644979,200,Domain=Language; organization=Industry only; openness=False
+categorical__organization_group_Industry-academia,-0.528377357756,0.589560840275,0.367380212275,0.925212168076,200,Domain=Language; organization=Industry only; openness=False
+categorical__organization_group_Other,0.0857339991533,1.08951647745,0.820251809699,1.47981428412,200,Domain=Language; organization=Industry only; openness=False
+categorical__organization_group_Unknown,0.0112415506972,1.01130497437,0.824842335353,1.22999609717,200,Domain=Language; organization=Industry only; openness=False
+categorical__open_group_True,-1.23403293103,0.291116155685,0.18535460831,0.457345345021,200,Domain=Language; organization=Industry only; openness=False
+categorical__open_group_Unknown,0.506807797011,1.65998372319,1.28406750509,2.53544839514,200,Domain=Language; organization=Industry only; openness=False

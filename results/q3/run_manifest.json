@@ -1,0 +1,17 @@
+{
+  "source": "notable_ai_models(1950-2026).csv",
+  "source_sha256": "679630db44f803f71886b10b952a5c537aad622216bb683754c21b6f7cc6d2d9",
+  "seed": 2027,
+  "command": "python analysis/q3.py",
+  "row_count": 1102,
+  "versions": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.7.2",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.10.8"
+  },
+  "protocol_sha256": "2ea5f85deeb6f04e49e61db0f1fec6b4069ca7c64256c53b35546bd4ba226e06"
+}

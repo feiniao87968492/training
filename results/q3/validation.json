@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "original_row_count_preserved": true,
+  "feature_leakage_guard": true,
+  "outer_family_isolation": true,
+  "confusion_totals_consistent": true,
+  "comparison_core_observed_positive": true,
+  "unknown_openness_not_reclassified": true,
+  "figure_triplets_present": true,
+  "model_fit_warnings": "See run_warnings.json; rendered layout audited separately"
+}

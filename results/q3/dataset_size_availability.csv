@@ -1,0 +1,22 @@
+primary_domain,records,dataset_size_observed,unit_warning
+3D modeling,7,4,Modality-specific units; not used in a cross-modality distance
+Audio,10,4,Modality-specific units; not used in a cross-modality distance
+Biology,45,35,Modality-specific units; not used in a cross-modality distance
+Cybersecurity,3,0,Modality-specific units; not used in a cross-modality distance
+Driving,1,0,Modality-specific units; not used in a cross-modality distance
+Earth science,8,2,Modality-specific units; not used in a cross-modality distance
+Games,47,28,Modality-specific units; not used in a cross-modality distance
+Image generation,49,19,Modality-specific units; not used in a cross-modality distance
+Language,475,290,Modality-specific units; not used in a cross-modality distance
+Materials science,2,2,Modality-specific units; not used in a cross-modality distance
+Mathematics,11,5,Modality-specific units; not used in a cross-modality distance
+Medicine,5,3,Modality-specific units; not used in a cross-modality distance
+Multimodal,87,23,Modality-specific units; not used in a cross-modality distance
+Other,17,15,Modality-specific units; not used in a cross-modality distance
+Recommendation,15,4,Modality-specific units; not used in a cross-modality distance
+Robotics,28,8,Modality-specific units; not used in a cross-modality distance
+Search,2,2,Modality-specific units; not used in a cross-modality distance
+Speech,37,25,Modality-specific units; not used in a cross-modality distance
+Video,22,9,Modality-specific units; not used in a cross-modality distance
+Vision,228,190,Modality-specific units; not used in a cross-modality distance
+,3,2,Modality-specific units; not used in a cross-modality distance

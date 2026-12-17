@@ -1,0 +1,34 @@
+{
+  "eligible_n": 157,
+  "excluded_n": 945,
+  "selected_k": 2,
+  "selected_geometry": "standard",
+  "features": [
+    "log_parameters",
+    "log_compute",
+    "log_cost"
+  ],
+  "selected_silhouette": 0.47006283845487096,
+  "stability_ari_median": 0.9745109180940011,
+  "stability_ari_q05": 0.9493323783487789,
+  "stability_ari_q95": 1.0,
+  "log_feature_correlations": {
+    "log_parameters": {
+      "log_parameters": 1.0,
+      "log_compute": 0.7882924899879351,
+      "log_cost": 0.7575709845353984
+    },
+    "log_compute": {
+      "log_parameters": 0.7882924899879351,
+      "log_compute": 1.0,
+      "log_cost": 0.9328096256074384
+    },
+    "log_cost": {
+      "log_parameters": 0.7575709845353984,
+      "log_compute": 0.9328096256074384,
+      "log_cost": 1.0
+    }
+  },
+  "dataset_size_policy": "Excluded from primary distances because a shared measurement-unit field is absent",
+  "inference_boundary": "Observed-cost subset only; stable partitions are not necessarily natural classes"
+}

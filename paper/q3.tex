@@ -1,0 +1,76 @@
+\input{results/q3/numbers.tex}
+\section{Model types and the open-weight comparison}
+\label{sec:q3}
+\subsection{Recognizing the supplied frontier label}
+We recognize the supplied label, not independently measured frontier capability. All \QThreeN{} records are retained, with \QThreePos{} positives (prevalence \QThreePrev). Weight availability is True, False, or Unknown; it does not imply fully open source.
+
+With $F_i$ the recorded frontier indicator, the model is
+\begin{equation}
+ \operatorname{logit}\Pr(F_i=1\mid X_i)
+ =\alpha+\beta_P\log_{10}P_i+\beta_C\log_{10}C_i
+ +\beta_t(t_i-2010)/5+\boldsymbol\gamma^{\mathsf T}Z_i.
+\end{equation}
+Here $Z_i$ encodes domain, institution type, weight availability, and missing-scale indicators. Imputation and scaling are learned inside training folds. Domains follow the problem's eight named groups plus Other/Unknown; institutions distinguish industry, academia, collaboration, and Other/Unknown. L2 regularization stabilizes correlated predictors.
+
+\textbf{Leakage control and imbalance.} Notability, names, source titles, citations, implied tokens and label synonyms are prohibited predictors. Canonical source URLs and base-model relations define 913 groups that never cross validation folds. Five outer stratified-group folds evaluate the procedure; three inner group folds select $C\in\{0.1,1,10\}$. Six parallel policies compare unweighted, balanced, and positive-class weights 2, 4, 16 or 32. Replacement requires inner average-precision (AP) gain $\geq0.01$ and recall loss $\leq0.05$. Balanced weighting wins every outer fold and the final fit ($C=0.1$); held-out labels select neither policy nor penalty.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.90\linewidth]{results/q3/q3_classification_pr.pdf}
+\caption{One out-of-fold score per original record, with source/base families held together. AP summarizes ranking; the prevalence line is the no-information baseline. Curves are descriptive held-out curves, not uncertainty bands.}
+\label{fig:q3pr}
+\end{figure}
+
+\textbf{Validation.} Selected-policy AP is \QThreeAP{} (95\% interval \QThreeAPLow--\QThreeAPHigh), versus prevalence \QThreePrev; ROC-AUC is \QThreeAUC{} (\QThreeAUCLow--\QThreeAUCHigh). At the prespecified 0.5 threshold, recall is \QThreeRecall, precision \QThreePrecision, and balanced accuracy \QThreeBA. Thus most labeled frontier models are retrieved, but approximately two thirds of positive flags are false positives. The unweighted comparator has AP \QThreeUnweightedAP{} but recall only \QThreeUnweightedRecall. Weighting improves retrieval rather than overall ranking or calibration; the reweighted scores are not calibrated deployment probabilities. Intervals use 500 family-bootstrap resamples of the fixed held-out predictions and do not include retraining uncertainty.
+
+\textbf{Odds ratios and transfer.} Per tenfold increase in parameters and compute, conditional odds ratios are \QThreeParamOR{} [\QThreeParamORLow, \QThreeParamORHigh] and \QThreeComputeOR{} [\QThreeComputeORLow, \QThreeComputeORHigh]. Per five publication years the OR is \QThreeYearOR{} [\QThreeYearORLow, \QThreeYearORHigh]; open versus non-open weights has OR \QThreeOpenOR{} [\QThreeOpenORLow, \QThreeOpenORHigh]. These are penalized descriptive ORs with 200 fixed-penalty family-bootstrap percentile intervals, not causal effects. Missing compute itself has OR 0.047 [0.016, 0.072]: the classifier partly recognizes the reporting process. Restricting to observed positive scales gives \QThreeObservedN{} records, prevalence \QThreeObservedPrev, AP \QThreeObservedAP{} and AUC \QThreeObservedAUC. A genuinely forward stress test trains through 2022, purges 30 training records related to test families, and tests \QThreeTemporalN{} records from 2023--2026 (\QThreeTemporalPos{} positives). Its independently training-selected policy yields AP \QThreeTemporalAP{} and AUC \QThreeTemporalAUC. Temporal degradation precludes claiming stable future frontier detection.
+
+\subsection{Interpretable clusters, conditional on disclosure}
+Only \QThreeClusterN{} records report positive parameters, training FLOP and constant-2023-USD cost; 945 are excluded from this distance calculation. Dataset sizes mix tokens, images and examples without a reliable unit field; they are audited by domain, not combined into a fabricated common metric. Clustering uses standardized $\log_{10}P$, $\log_{10}C$ and $\log_{10}K$.
+
+Six prespecified geometries compare standard, robust, and min--max K-means, standard/robust scaling with row-normalized chord geometry, and average-linkage Manhattan clustering. Each tests $k=2,\ldots,6$, requires at least eight records per cluster, and is scored in the same reference standardized-log Euclidean geometry. An alternative needs a silhouette gain of 0.02 with median resample ARI no more than 0.05 worse. None qualifies; Manhattan linkage fails the minimum-size constraint. Standard K-means with $k=\QThreeClusterK$ is retained (silhouette \QThreeSilhouette).
+
+\begin{table}[H]\centering\small
+\caption{Cluster medians in original units. Open/non-open/unknown counts remain separate.}
+\input{results/q3/cluster_table.tex}
+\label{tab:q3clusters}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=.84\linewidth]{results/q3/q3_cluster_profiles.pdf}
+\caption{Centroids in the same standardized log units. The two groups differ primarily in overall resource scale; plotted centroids describe the fitted partition, not inferential means.}
+\label{fig:q3clusters}
+\end{figure}
+
+The smaller-resource group has 92 records, median release year 2020, and 53 open-weight models; the larger-resource group has 65 records, median year 2022, and 31 open-weight models. Both are dominated by Language and industry participation. Therefore ``lower-resource'' and ``higher-resource'' are defensible labels; ``early models'' and ``closed frontier models'' would overstate the evidence. Within-sample stability is high: 100 repeated 80\%-without-replacement fits, including renewed standardization, give median adjusted Rand index \QThreeARI{} (5th--95th percentiles \QThreeARILow--\QThreeARIHigh). However, compute and cost correlate at 0.933 on the log scale, so the resource axis is partly redundant. Removing cost on the same sample retains two clusters but changes assignments (ARI 0.805). Using all 481 positive parameter/compute pairs also selects two clusters, yet agreement on the primary sample is only $-0.017$. Thus stability within the disclosed-cost subset does not establish population-wide natural model types.
+
+\subsection{Does openness imply less compute at equal scale?}
+This comparison excludes Unknown weight availability and requires observed positive parameters and compute: \QThreeComparisonN{} records, comprising \QThreeOpenN{} open and \QThreeNonopenN{} non-open. No core scale values are imputed. Let $w=1$ denote open weights and $p=\log_{10}P-9$. We fit
+\begin{equation}
+ \log_{10}C=\alpha+\beta_Pp+\beta_Ww+\beta_{PW}pw
+ +\beta_t(t-2010)/5+\delta_{\mathrm{domain}}+\eta_{\mathrm{institution}}+\epsilon.
+ \label{eq:q3interaction}
+\end{equation}
+Small domains are pooled; uncertainty uses source/base-family-clustered covariance (339 groups). At fixed year, domain and institution, the open/non-open compute ratio is
+\begin{equation}
+ R(P)=10^{\beta_W+\beta_{PW}(\log_{10}P-9)}.
+ \label{eq:q3ratio}
+\end{equation}
+We restrict the curve to the intersection of each group's central 80\% parameter range: $\log_{10}P\in[\QThreeSupportLow,\QThreeSupportHigh]$. This is shared scale support, not proof of overlap in every domain--year stratum. Confidence limits transform the linear contrast's clustered standard error; they are pointwise, not simultaneous or prediction intervals.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.90\linewidth]{results/q3/q3_compute_ratio.pdf}
+\caption{Conditional compute ratio from Eq.~\eqref{eq:q3ratio}. Values below one would favor lower reported compute for open weights at a comparable total parameter count. The shaded region is a pointwise 95\% confidence interval.}
+\label{fig:q3ratio}
+\end{figure}
+
+The interaction coefficient is \QThreeInteraction{} ($p=\QThreeInteractionP$); model $R^2=\QThreeRSquared$. At the log-midpoint, $P=\QThreeRefParameters$, the ratio is \QThreeRatio{} [\QThreeRatioLow, \QThreeRatioHigh]. At one billion parameters it is 1.98 [1.05, 3.74]; at the lower and upper shared-support endpoints it is respectively 2.75 [1.07, 7.03] and 0.942 [0.452, 1.96]. These prespecified pointwise comparisons do not establish a general open-weight compute advantage. At the upper scale the data are inconclusive, not evidence of equal compute.
+
+\begin{table}[H]\centering\small
+\caption{Sensitivity at the same $5.63\times10^9$-parameter reference. Every specification retains the interaction and available controls.}
+\input{results/q3/sensitivity_table.tex}
+\label{tab:q3sensitivity}
+\end{table}
+
+Seven parallel candidates compare additive/interaction/quadratic OLS, additive/interaction median regression, and 0.25/0.75-quantile interaction regression. Identical five-family-fold validation gives interaction OLS mean absolute error 0.842 log units; the best alternative, quadratic OLS (0.834), gains only 0.92\%, below the 2\% adoption threshold. We retain interaction OLS and do not substitute quantile estimands for mean associations. All 19 decision-level candidates are saved in the ablation table.
+
+\textbf{Answer and scope.} The supplied records do not support the claim that open-weight models generally reach comparable parameter scales with less training compute. Several estimates instead exceed one, notably in Language-only and non-finetuned samples, while other intervals include one. Training duration/data volume, sparse versus dense activation, inherited pretraining, disclosure selection, and different objectives can explain the observed pattern without a causal effect of openness. Equal total parameters are not equal capability or equal active parameters. Recommendations should therefore distinguish transparency and reuse benefits from unproven compute efficiency.

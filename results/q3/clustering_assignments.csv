@@ -1,0 +1,158 @@
+row_id,model,family_group,cluster,publication_year,primary_domain,organization_group,open_group,parameters,training_compute_flop,training_compute_cost_2023_usd
+41,A.X K2,41,2,2026,Language,Industry only,True,688000000000,1.8e+24,12400000
+170,Grok 4,168,2,2025,Language,Industry only,False,3e+12,5e+26,387803482.262
+175,DeepSeek-R1 (May 2025),175,2,2025,Language,Industry only,True,671000000000,3.3e+24,6770000
+186,Llama 4 Behemoth (preview),186,2,2025,Multimodal,Industry only,False,2e+12,5.184e+25,44584457.4124
+191,DeepSeek-V3 (Mar 2025),175,2,2025,Language,Industry only,True,671000000000,3.3e+24,5390000
+203,Grok 3,203,2,2025,Language,Industry only,False,3e+12,3.5e+26,217835545.527
+209,DeepSeek-R1,175,2,2025,Language,Industry only,True,671000000000,3.3e+24,6770000
+215,DeepSeek-V3,175,2,2024,Language,Industry only,True,671000000000,3.3e+24,5390000
+270,Llama 3.1-405B,270,2,2024,Language,Industry only,True,405000000000,3.8e+25,52885433.954
+280,Nemotron-4 340B,280,2,2024,Language,Industry only,True,340000000000,1.8e+25,21271017.9622
+303,MegaScale (Production),303,2,2024,Language,Industry-academia,False,530000000000,3.9e+24,2614019.245
+334,Nemotron-3-8B,334,2,2023,Language,Industry only,True,8000000000,1.8e+23,214467.020135
+337,SPHINX (Llama 2 13B),337,2,2023,Vision,Academia only,True,19900000000,3.04e+22,239188.687534
+353,CODEFUSION (Python),353,1,2023,Language,Industry only,False,75000000,7.92e+18,8.54223567106
+363,Amazon Titan,363,2,2023,Language,Industry only,False,200000000000,4.8e+24,7933464.67373
+369,Falcon-180B,369,2,2023,Language,Other,True,180000000000,3.76e+24,10743500.8688
+378,Llama 2-70B,281,2,2023,Language,Industry only,True,70000000000,8.1e+23,1102561.194
+379,Llama 2-7B,281,2,2023,Language,Industry only,True,7000000000,8.4e+22,114259.385272
+381,InternLM,381,2,2023,Language,Industry-academia,False,104000000000,9.984e+23,1505257.378
+382,xTrimoPGLM -100B,382,2,2023,Biology,Industry-academia,False,100000000000,6.2e+23,1823415.258
+383,Pangu-Weather,383,1,2023,Earth science,Industry only,True,256000000,3.98e+22,51279.0175191
+386,HyenaDNA,386,1,2023,Biology,Academia only,True,6600000,1.811e+21,5000
+399,PaLM 2,319,2,2023,Language,Industry only,False,340000000000,7.34e+24,5014266.98352
+401,StarCoder,401,2,2023,Language,Industry-academia,True,15500000000,8.46e+22,212217.650753
+403,LLaVA,338,1,2023,Multimodal,Industry-academia,True,13000000000,7.8049e+22,42.4626726069
+404,DINOv2,404,1,2023,Vision,Industry-academia,True,1140000000,7.41851136e+21,10203.6051811
+405,Incoder-6.7B,405,1,2023,Language,Industry-academia,True,6700000000,3.00001e+21,3129.07713656
+406,Segment Anything Model,400,1,2023,Vision,Industry only,True,636000000,7.8e+21,15888.4112285
+407,BloombergGPT,407,2,2023,Language,Industry-academia,False,50558868480,2.36e+23,369586.13528
+408,VideoMAE V2,408,1,2023,Video,Academia only,True,1000000000,9.7e+21,18339.9692807
+413,Falcon-40B,369,2,2023,Language,Other,True,40000000000,2.4e+23,319783.157242
+414,GPT-4 (Mar 2023),366,2,2023,Multimodal,Industry only,False,1.8e+12,2.1e+25,37334304.9766
+418,AudioGen,418,1,2023,Audio,Industry-academia,True,1000000000,9.5e+21,9429.74091063
+419,DiT-XL/2,354,1,2023,Image generation,Academia only,True,675000000,6e+20,111048.196131
+420,LLaMA-65B,420,2,2023,Language,Industry only,True,65200000000,5.5e+23,578026.3043
+422,ViT-22B,422,2,2023,Vision,Industry only,False,21743000000,1.93248e+23,285555.570162
+425,BLIP-2 (Q-Former),425,1,2023,Vision,Industry only,True,1480000000,1.20000000001e+21,1960.82253827
+426,DDPM-IP (CelebA),426,1,2023,Image generation,Academia only,True,295000000,3.5e+20,390.486131767
+428,Ankh_large,428,1,2023,Biology,Academia only,True,1900000000,6.5e+21,4802.39824907
+429,Nucleotide Transformer,429,1,2023,Biology,Industry-academia,True,2500000000,8.08e+21,51064.7062139
+431,VALL-E,431,1,2023,Audio,Industry only,False,353000000,1.01e+19,11.4057519649
+442,AR-LDM,354,1,2022,Image generation,Industry-academia,False,1500000000,5.1e+20,745.836057556
+443,Fusion in Encoder,443,1,2022,Language,Industry only,False,330000000,1.3e+20,233.06303221
+444,Galactica,444,2,2022,Language,Industry only,True,120000000000,3.24e+23,591076.894354
+445,EVA-01,445,1,2022,Vision,Academia only,True,1011000000,1.501e+22,29374.4690944
+462,PaLI,462,2,2022,Language,Industry only,False,16900000000,1.69e+23,50878.1077737
+466,GLM-130B,466,2,2022,Language,Academia only,True,130000000000,3.5490054945e+23,820296.63131
+467,AlexaTM 20B,467,2,2022,Language,Industry only,False,19750000000,2.04374016e+23,267943.21131
+468,OmegaPLM,468,1,2022,Biology,Academia only,False,670000000,1.03514112e+22,52400.3211853
+469,ESM2-15B,469,2,2022,Biology,Industry-academia,True,15000000000,7.35000000001e+22,163467.8202
+470,BLOOM-176B,347,2,2022,Language,Industry only,True,176247271424,3.65664e+23,995819.1171
+471,NLLB,471,2,2022,Language,Industry only,True,54500000000,1.751113728e+22,50667.2503404
+472,CodeT5-large,472,1,2022,Language,Industry only,True,770000000,2.72e+21,4478.14568441
+474,ProGen2-xlarge,474,1,2022,Biology,Industry-academia,True,6400000000,1.35e+22,11850.1784103
+475,Parti,475,2,2022,Image generation,Industry only,False,20000000000,5.09607936e+23,427178.712
+476,CoCa,476,2,2022,Vision,Industry only,False,2100000000,7.3e+22,78043.3756912
+482,Tranception,435,1,2022,Biology,Industry-academia,True,700000000,7.24e+21,15247.4360885
+483,Imagen,483,1,2022,Image generation,Industry only,False,7762000000,1.46e+22,7915.82380615
+485,Gato,485,1,2022,Multimodal,Industry only,False,1180000000,4.02e+21,3523.06498008
+486,UL2,357,2,2022,Language,Industry only,True,20000000000,1.2e+23,126785.762035
+488,OPT-175B,465,2,2022,Language,Industry only,True,175000000000,4.3e+23,733634.637
+489,Flamingo,489,2,2022,Multimodal,Industry only,False,80000000000,2.18972e+23,183423.163306
+492,Stable Diffusion (LDM-KL-8-G),354,2,2022,Image generation,Industry-academia,True,1450000000,5e+22,111248.216981
+495,PaLM (540B),417,2,2022,Language,Industry only,False,540350000000,2.5272e+24,3060364.59699
+508,LaMDA,508,2,2022,Language,Industry only,False,137000000000,3.55e+23,229949.98626
+510,GPT-NeoX-20B,510,2,2022,Language,Other,True,20000000000,9.31627008e+22,184272.80736
+522,Detic,522,1,2022,Vision,Industry-academia,True,88000000,2.34399744e+19,191.445818256
+526,XGLM-7.5B,526,2,2021,Language,Industry only,True,7500000000,2.25e+22,104152.225901
+529,GLaM,529,2,2021,Language,Industry only,False,1.2e+12,3.6363112434e+23,541437.41624
+530,Gopher (280B),530,2,2021,Language,Industry only,False,280000000000,6.31e+23,640616.852235
+534,Florence,534,1,2021,Vision,Industry only,False,893000000,4.831e+22,106950.615693
+535,BASIC-L,535,1,2021,Vision,Industry only,False,3070000000,4.12e+22,1684.77071213
+536,Swin Transformer V2 (SwinV2-G),536,1,2021,Vision,Industry only,True,3000000000,1.1e+21,2326.66365038
+540,CodeT5-base,540,1,2021,Language,Industry-academia,True,220000000,1.56e+21,3114.86909462
+546,Yuan 1.0,546,2,2021,Language,Industry only,False,245730000000,3.538e+23,591664.579871
+547,Megatron-Turing NLG 530B,547,2,2021,Language,Industry only,False,530000000000,8.586e+23,3848505.62565
+552,HyperCLOVA 204B,552,2,2021,Language,Industry only,False,204000000000,2.0000000001e+23,441770.003818
+558,Jurassic-1-Jumbo,558,2,2021,Language,Industry only,False,178000000000,3.7e+23,836700.05083
+563,SEER,563,1,2021,Vision,Industry-academia,True,1300000000,1.8e+22,34114.2524637
+564,GOAT,564,1,2021,Games,Industry only,False,3472816,2.412e+22,84799.7851744
+567,ERNIE 3.0,567,2,2021,Language,Industry only,True,10000000000,2.25e+22,39104.2671036
+570,EfficientNetV2-XL,570,1,2021,Vision,Industry only,True,208000000,9.56e+19,104.340134016
+573,ALIGN,573,1,2021,Multimodal,Industry only,False,820000000,2.59867e+22,32852.9166044
+574,Denoising Diffusion Probabilistic Models (LSUN Bedroom),574,1,2021,Vision,Academia only,True,256000000,7.840125e+19,436.308484475
+575,DeBERTa,575,1,2021,Language,Industry only,True,1500000000,2.588e+22,6682.22899867
+576,CoAtNet,576,1,2021,Vision,Industry only,False,2440000000,4.27e+22,1887.16359256
+577,EMDR,577,1,2021,Language,Industry-academia,True,440000000,1.91e+21,2773.31243078
+578,ViT-G/14,408,1,2021,Vision,Industry only,False,1843000000,5.85e+22,3847.86139221
+579,ByT5-XXL,579,2,2021,Language,Industry only,True,12900000000,8.1e+22,92453.3763567
+580,CogView,580,2,2021,Image generation,Industry-academia,True,4000000000,2.68e+22,60071.7066648
+582,MedBERT,582,1,2021,Medicine,Academia only,False,17000000,9.47e+18,62.4864549361
+583,ADM,583,1,2021,Image generation,Industry only,True,559000000,6.2e+21,11274.4843265
+584,ProtBERT-BFD,517,1,2021,Biology,Industry-academia,True,420000000,3.9e+22,45350.7359567
+586,PLUG,586,2,2021,Language,Industry only,False,27000000000,3.5997696e+22,108672.691364
+589,M6-T,589,2,2021,Multimodal,Industry only,False,1.0027e+12,5.5e+21,13156.8612353
+590,Meta Pseudo Labels,590,1,2021,Vision,Industry only,False,480000000,4.79e+22,53844.2805919
+593,MSA Transformer,593,1,2021,Biology,Industry-academia,True,100000000,5.49e+21,13256.9373015
+597,Switch,597,2,2021,Language,Industry only,True,1.571e+12,8.22e+22,145100.897676
+600,CLIP (ViT L/14@336px),446,1,2021,Multimodal,Industry only,True,370000000,1.05e+22,24638.5184134
+601,DALL-E,601,2,2021,Image generation,Industry only,False,12000000000,4.7e+22,125818.6901
+606,ESM1b,606,1,2020,Biology,Industry-academia,True,652400000,5.1e+21,924.324889103
+607,CPM-Large,607,1,2020,Language,Academia only,True,2600000000,2.6052e+20,7340.09904472
+608,AlphaFold 2,367,1,2020,Biology,Industry only,True,93000000,2.99e+21,3841.77261227
+611,ViT-Huge/14,400,1,2020,Vision,Industry only,True,632000000,4.262e+21,6724.02324126
+612,wave2vec 2.0 LARGE,612,1,2020,Speech,Industry only,True,317000000,3.87072e+21,5021.24107536
+613,German ELECTRA Large,613,1,2020,Language,Industry only,True,335000000,1.42829568e+21,2392.28833498
+614,Conformer + Wav2vec 2.0 + Noisy Student,614,1,2020,Speech,Industry only,False,1000000000,7.6e+21,9449.54166114
+615,mT5-XXL,307,2,2020,Language,Industry only,True,13000000000,8.2e+22,179442.02914
+616,LUKE,484,1,2020,Language,Academia only,True,483000000,1.8144e+22,4186.38356573
+617,ProBERTa,617,1,2020,Biology,Academia only,True,44000000,9.72e+18,26.2069924357
+623,GShard (dense),623,2,2020,Language,Industry only,False,2300000000,4.765e+22,266200.031598
+624,GPT-3 175B (davinci),514,2,2020,Language,Industry only,False,174600000000,3.14e+23,2116866.24284
+625,DETR,625,1,2020,Vision,Industry only,True,60000000,4e+20,959.909762721
+630,UnifiedQA,314,1,2020,Language,Academia only,True,11000000000,1.65e+19,59.1220869074
+631,Once for All,631,1,2020,Vision,Industry-academia,True,7700000,6.237e+20,1753.92556768
+644,Turing-NLG,644,2,2020,Language,Industry only,False,17000000000,1.57e+22,51659.7132909
+645,ALBERT-xxlarge,645,1,2020,Language,Industry-academia,True,235000000,2.39e+21,4439.92129851
+649,Meena,649,2,2020,Language,Industry only,False,2600000000,1.12e+23,214809.912135
+654,OpenAI Five,654,2,2019,Games,Industry only,False,159000000,6.7e+22,4328311.47048
+655,OpenAI Five Rerun,655,1,2019,Games,Industry only,False,159000000,1.3e+22,321105.9055
+665,Noisy Student (L2),665,1,2019,Vision,Industry-academia,False,480000000,2.612e+22,45609.7311962
+666,CamemBERT,666,1,2019,Language,Industry-academia,True,335000000,8.3e+20,2319.54194785
+668,XLM-RoBERTa,668,1,2019,Language,Industry only,True,550000000,2.076e+22,77861.3181955
+670,AlphaStar,670,1,2019,Games,Industry only,False,139000000,1.0773400001e+23,130654.073304
+672,T5-11B,314,2,2019,Language,Industry only,True,11000000000,3.3e+22,78464.6828281
+673,T5-3B,314,1,2019,Language,Industry only,True,2800000000,9.0000000001e+21,17420.7093934
+679,Megatron-BERT,679,2,2019,Language,Industry only,False,3900000000,2.2e+22,171818.641967
+681,Megatron-LM (8.3B),679,2,2019,Language,Industry only,False,8300000000,9.1e+21,109287.557589
+688,RoBERTa Large,484,1,2019,Language,Industry-academia,True,355000000,8.5067e+21,85350.2350127
+697,XLNet,697,1,2019,Language,Industry-academia,True,340000000,6.19e+21,13644.9591354
+711,SciBERT,423,1,2019,Language,Other,True,110000000,8.926848e+19,247.262890103
+713,KataGo,713,1,2019,Games,Industry only,True,2500000,2.32e+19,104.914258516
+714,GPT-2 (1.5B),714,1,2019,Language,Industry only,True,1500000000,1.92e+21,4348.443645
+725,Mesh-TensorFlow Transformer 2.9B (translation),725,1,2018,Language,Industry only,False,2900000000,6.84288e+19,395.716560003
+726,Mesh-TensorFlow Transformer 4.9B (language),725,1,2018,Language,Industry only,False,4900000000,1.617408e+20,935.330050916
+729,BERT-Large,341,1,2018,Language,Industry only,True,340000000,2.85e+20,1751.47700877
+731,Transformer (Adaptive Input Embeddings) WT103,545,1,2018,Language,Industry only,True,247000000,4.47e+19,2880.9172787
+734,Transformer + Simple Recurrent Unit,734,1,2018,Language,Industry-academia,False,90000000,1.1e+19,45.3732192449
+747,ResNeXt-101 32x48d,747,1,2018,Vision,Industry only,True,829000000,8.74395e+21,134077.426886
+753,IMPALA,753,1,2018,Games,Industry only,False,1600000,1.68e+20,53.4284680449
+770,AlphaGo Zero,769,1,2017,Games,Industry only,False,46400244,6.4943991029e+20,1213.87073157
+790,JFT,790,1,2017,Vision,Industry-academia,Unknown,44654504,8.43e+20,17910.7595078
+796,Transformer,796,1,2017,Language,Industry only,False,213000000,7.4245248e+18,438.035651842
+809,MoE-Multi,809,1,2017,Language,Industry-academia,False,8700000000,9.393905664e+19,3874.12265
+820,PolyNet,820,1,2016,Vision,Academia only,Unknown,92000000,6.4e+19,617.1106542
+826,BIDAF,826,1,2016,Language,Academia only,True,2600000,3.4686144e+18,41.2501455678
+828,NASv3 (CIFAR-10),827,1,2016,Vision,Industry only,Unknown,37400000,2.2e+21,21184.4410904
+832,Xception,832,1,2016,Vision,Industry only,Unknown,22855952,4.36e+20,13108.8523557
+833,GNMT,833,1,2016,Language,Industry only,False,278000000,6.62e+21,201331.569938
+867,Inception v3,867,1,2015,Vision,Industry-academia,Unknown,23626728,1e+20,1218.18101048
+872,AlphaGo Fan,860,1,2015,Games,Industry only,False,8209984,3.8e+20,4828.3222768
+888,"MSRA (C, PReLU)",888,1,2015,Vision,Industry only,Unknown,87048800,2.397403008e+19,1394.1157088
+903,VGG16,848,1,2014,Vision,Academia only,Unknown,138000000,1.2291e+19,239.237665501
+929,TransE,929,1,2013,Language,Industry-academia,Unknown,942000000,1.340928e+18,30.0280973133
+942,DNN EM segmentation,942,1,2012,Vision,Academia only,False,218896,4.78e+17,3.90458539844
+947,AlexNet,947,1,2012,Vision,Academia only,Unknown,60000000,4.7e+17,15.5697529984
+950,Unsupervised High-level Feature Learner,950,1,2012,Vision,Industry only,Unknown,1000000000,6e+17,16.0292574618

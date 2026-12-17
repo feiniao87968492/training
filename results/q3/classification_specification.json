@@ -1,0 +1,55 @@
+{
+  "features": [
+    "log_parameters",
+    "log_compute",
+    "year_5",
+    "domain_group",
+    "organization_group",
+    "open_group"
+  ],
+  "forbidden_features": [
+    "base_model",
+    "citations",
+    "implied_training_tokens",
+    "is_frontier_model",
+    "link",
+    "model",
+    "notability_criteria"
+  ],
+  "groups": 913,
+  "largest_group": 7,
+  "final_C": 0.1,
+  "final_policy": "balanced",
+  "final_inner_average_precision": 0.5826224076521861,
+  "outer_fold_selected_policies": [
+    {
+      "fold": 1,
+      "selected_policy": "balanced"
+    },
+    {
+      "fold": 2,
+      "selected_policy": "balanced"
+    },
+    {
+      "fold": 3,
+      "selected_policy": "balanced"
+    },
+    {
+      "fold": 4,
+      "selected_policy": "balanced"
+    },
+    {
+      "fold": 5,
+      "selected_policy": "balanced"
+    }
+  ],
+  "temporal_policy": "positive32",
+  "temporal_C": 10.0,
+  "temporal_train_n": 640,
+  "temporal_test_n": 432,
+  "temporal_purged_training_rows": 30,
+  "threshold": 0.5,
+  "OR_interval": "200 family-bootstrap percentile intervals, selected C fixed",
+  "performance_interval": "500 family bootstrap resamples of fixed held-out predictions",
+  "probability_warning": "Class-reweighted scores are not calibrated deployment probabilities"
+}

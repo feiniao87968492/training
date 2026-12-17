@@ -1,0 +1,3 @@
+cluster,n,median_year,median_parameters,median_compute_flop,median_cost_2023_usd,open_true,open_false,open_unknown,modal_domain,modal_organization,year_min,year_max
+1,92,2020,395000000,2.06e+21,3860.99202111,53,29,10,Language,Industry only,2012,2023
+2,65,2022,80000000000,2.4e+23,427178.712,31,34,0,Language,Industry only,2019,2026

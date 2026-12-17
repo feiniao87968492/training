@@ -1,0 +1,10 @@
+{
+  "selected_supplementary_predictor": "OLS_interaction",
+  "selected_mae": 0.8422313817524557,
+  "baseline_interaction_ols_mae": 0.8422313817524557,
+  "relative_mae_gain": 0.0,
+  "reference_log10_parameters": 9.750392586458728,
+  "supplementary_open_nonopen_ratio": 1.6085327349164025,
+  "primary_mean_association": "Prespecified OLS interaction retained; quantile estimands are not silently substituted",
+  "selection_warning": "Ablation winner score is exploratory, not an independent test of the selected candidate"
+}

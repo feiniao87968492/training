@@ -1,0 +1,26 @@
+{
+  "title": "Compute at a matched parameter scale",
+  "source": "notable_ai_models(1950-2026).csv",
+  "source_sha256": "679630db44f803f71886b10b952a5c537aad622216bb683754c21b6f7cc6d2d9",
+  "script": "analysis/q3.py",
+  "command": "python analysis/q3.py",
+  "seed": 2027,
+  "source_data": "q3_compute_ratio.csv",
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "dpi": 300,
+  "backend": "matplotlib",
+  "archetype": "Single quantitative panel",
+  "row_unit": "Original model record",
+  "n": 401,
+  "groups": 339,
+  "n_open": 221,
+  "n_nonopen": 180,
+  "filter": "Explicit True/False open weights and positive observed parameters and compute",
+  "transform": "Interaction OLS in log10 compute and log10 total parameters; year/5, domain and organization controls",
+  "uncertainty": "Pointwise 95% intervals from family-clustered covariance; not simultaneous bands or prediction intervals",
+  "claim_boundary": "Conditional association in disclosed-scale sample; not causal or capability-matched efficiency"
+}

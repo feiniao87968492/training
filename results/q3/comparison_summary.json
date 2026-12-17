@@ -1,0 +1,39 @@
+{
+  "n": 401,
+  "n_open": 221,
+  "n_nonopen": 180,
+  "excluded": 701,
+  "groups": 339,
+  "r_squared": 0.8520788864501482,
+  "formula": "log_compute ~ param_center * open_flag + year_5 + C(regression_domain) + C(organization_group)",
+  "covariance": "source/base-family-clustered; normal-reference pointwise intervals",
+  "shared_log10_parameter_support": [
+    7.819543935541868,
+    11.681241237375588
+  ],
+  "reference_contrast": {
+    "log10_parameters": 9.750392586458728,
+    "parameters": 5628498911.788121,
+    "log10_ratio": 0.2064299035649398,
+    "standard_error": 0.11538415820658969,
+    "compute_ratio": 1.6085327349164076,
+    "lower_95": 0.9556109314374599,
+    "upper_95": 2.7075637941956607
+  },
+  "interaction_coefficient": -0.12024852880100076,
+  "interaction_p": 0.11439143492924425,
+  "lower_compute_evidence": false,
+  "higher_compute_evidence": false,
+  "interpretation": "Conditional association at matched total parameter scale, year, domain and organization; not causal or capability-matched efficiency",
+  "pointwise_not_simultaneous": true,
+  "ablation": {
+    "selected_supplementary_predictor": "OLS_interaction",
+    "selected_mae": 0.8422313817524557,
+    "baseline_interaction_ols_mae": 0.8422313817524557,
+    "relative_mae_gain": 0.0,
+    "reference_log10_parameters": 9.750392586458728,
+    "supplementary_open_nonopen_ratio": 1.6085327349164025,
+    "primary_mean_association": "Prespecified OLS interaction retained; quantile estimands are not silently substituted",
+    "selection_warning": "Ablation winner score is exploratory, not an independent test of the selected candidate"
+  }
+}

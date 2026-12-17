@@ -1,0 +1,24 @@
+{
+  "title": "Held-out frontier-label recognition",
+  "source": "notable_ai_models(1950-2026).csv",
+  "source_sha256": "679630db44f803f71886b10b952a5c537aad622216bb683754c21b6f7cc6d2d9",
+  "script": "analysis/q3.py",
+  "command": "python analysis/q3.py",
+  "seed": 2027,
+  "source_data": "q3_classification_pr.csv",
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "dpi": 300,
+  "backend": "matplotlib",
+  "archetype": "Single quantitative panel",
+  "row_unit": "Original model record",
+  "n": 1102,
+  "positive": 124,
+  "validation": "Five outer source/base-family folds; imbalance policy and C selected only by three inner group folds",
+  "uncertainty": "Curves pool one held-out score per row; AP intervals are supplied separately in classification_metric_intervals.csv",
+  "transform": "Fold-only median imputation and standardization; log10 positive parameters/compute",
+  "claim_boundary": "Recognition of a supplied label, not independent capability measurement; balanced scores are not calibrated probabilities"
+}

@@ -182,9 +182,17 @@ def main():
     annual = annual_series(frame)
     errors, scores, selected = backtest(annual)
     estimates, diagnostics = projections(annual, selected)
+    holdout_rows = []
+    for metric, cohort in annual.groupby('metric'):
+        _, test = forecast(cohort, selected[metric], 2025, np.array([2026]))
+        truth = np.log10(cohort.loc[cohort.year.eq(2026), 'median'].item())
+        row = test.iloc[0].to_dict()
+        holdout_rows.append(dict(metric=metric, model=selected[metric], year=2026, actual=truth,
+                                 error=row['log_pred']-truth, **row))
     dense, places = tokens(frame), geographic(frame)
     for name, table in [('annual', annual), ('backtests', errors), ('scores', scores), ('forecast', estimates),
-                        ('diagnostics', diagnostics), ('dense_tokens', dense), ('geography', places)]:
+                        ('diagnostics', diagnostics), ('dense_tokens', dense), ('geography', places),
+                        ('partial_year_holdout', pd.DataFrame(holdout_rows))]:
         table.to_csv(OUT / (name + '.csv'),index=False)
     trend_figure(annual, estimates)
     print(scores.to_string(index=False), diagnostics.to_string(index=False), sep='\n')

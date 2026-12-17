@@ -1,0 +1,25 @@
+{
+  "title": "Technical profiles in the disclosed-cost sample",
+  "source": "notable_ai_models(1950-2026).csv",
+  "source_sha256": "679630db44f803f71886b10b952a5c537aad622216bb683754c21b6f7cc6d2d9",
+  "script": "analysis/q3.py",
+  "command": "python analysis/q3.py",
+  "seed": 2027,
+  "source_data": "q3_cluster_profiles.csv",
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "dpi": 300,
+  "backend": "matplotlib",
+  "archetype": "Single quantitative panel",
+  "row_unit": "Original model record",
+  "n": 157,
+  "filter": "Complete, strictly positive parameters, training FLOP, training_compute_cost_2023_usd",
+  "transform": "Column-wise z scores of log10 measures",
+  "uncertainty": "Descriptive centroids, not inferential mean estimates; sample stability assessed separately by 100 resamples",
+  "cluster_selection": "Six geometries, k=2..6, common-reference silhouette and stability guard; all clusters >=8 rows",
+  "dataset_size": "Excluded from distance because measurement units are modality-specific",
+  "claim_boundary": "Partition of observed-cost records, not universal AI model types"
+}
