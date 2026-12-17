@@ -1,0 +1,9 @@
+{
+  "source": "analysis/q4.py",
+  "dpi": 300,
+  "x": "publication year",
+  "y_top": "base-10 order of magnitude",
+  "y_bottom": "nonmissing positive count / all records of year",
+  "interval": "pointwise 95% conditional prediction interval",
+  "snapshot": "2026-11-10"
+}

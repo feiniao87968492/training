@@ -1,0 +1,42 @@
+\section{Growth in the scale that is actually disclosed}
+\subsection{What can the annual median identify?}
+For measure $X\in\{P,C\}$ (total parameters or training FLOP), our target is
+$y_t=\log_{10}\operatorname{median}\{X_i:t_i=t,\ X_i>0\text{ reported}\}$.
+The order matters for an even-sized cohort: we take the median in original units. Both series span 1990--2026; neither has a reported observation in 2002. We preserve the calendar gap. Annual maxima describe the reported upper envelope but are much more sensitive to one disclosure. Neither statistic is a census of releases.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.92\linewidth]{results/q4/scales.png}
+\caption{The reported median, its upper envelope, and the share of records contributing to each year's median. The shaded projections refer to the same reported-median target, not the largest model. Early points can represent a single record.}\label{fig:trend}
+\end{figure}
+
+Missingness changes what is knowable, not just the width of a standard error. For a year with $m$ missing positive scales, augment the observed set with $m$ zeros (a limiting lower bound) and then with $m$ arbitrarily large values. The resulting medians bound the median across \emph{all listed records}. In 2025 the parameter median across all 111 records is bounded between $3.3\times10^9$ and $10^{12}$, whereas the 60 disclosed values have median $1.26\times10^{11}$. In 2026 only 45 of 103 records disclose parameters and 26 disclose compute: neither all-record median has a finite informative two-sided bound. Figure~\ref{fig:trend} therefore forecasts an observable series rather than filling in a majority of its endpoint.
+
+\subsection{Forecast competition and uncertainty}
+At each origin $o=2015,\ldots,2021$, we train on years no later than $o$ and forecast $o+1$ through $o+4$. We minimize $\sum_{o,h}|y_{o+h}-\hat y_{o+h|o}|/28$ separately for each metric. Calendar horizons match the 2030 decision horizon. Candidate level models use a five-year mean; trend models use ordinary least squares over all available years or the last 12, or a continuous linear spline with a 2012 knot. Two stochastic alternatives evolve from the latest observed level, without or with drift. For a gap $g$ we model $\Delta y\sim N(g\mu,g\sigma^2)$, so the drift estimate is total log change divided by elapsed years. Table~\ref{tab:q4bench} shows the entire comparison.
+
+\begin{table}[htbp]\centering\small
+\caption{Rolling mean absolute error (dex; lower is better). The same 28 horizon--origin pairs are used in every column.}\label{tab:q4bench}
+\begin{tabular}{lrrrrrr}\toprule
+ & Level (5) & Trend (all) & Knot (2012) & Trend (12) & Walk & Walk + drift\\\midrule
+Compute & 2.551 & 2.010 & 1.127 & \textbf{0.743} & 1.679 & 1.130\\
+Parameters & 1.225 & 0.588 & 0.987 & 0.856 & 0.931 & \textbf{0.530}\\\bottomrule\end{tabular}
+\end{table}
+
+The final compute slope is $0.657$ dex/year ($4.54\times$/year); the parameter drift is $0.238$ dex/year ($1.73\times$/year). These are forecasts under two different designs, not technological laws. Backtest bias (prediction minus observation) is $-0.381$ and $-0.494$ dex respectively. Prediction intervals for the trend use residual variance times $1+x'(X'X)^{-1}x$. For the drift model, horizon-$h$ prediction variance is $\hat\sigma^2(h+h^2/G)$, with $G$ the total elapsed training years. Both intervals use the fitted Student-$t$ quantile and are exponentiated only at the end. The point forecast is central on the log scale, not the arithmetic expectation in raw units.
+
+\begin{table}[htbp]\centering\small
+\caption{Reported annual-median forecasts (point and nominal 95\% prediction interval). Scientific notation is used throughout.}\label{tab:projections}
+\begin{tabular}{lrrrr}\toprule
+Year & Compute (FLOP) & 95\% PI & Parameters & 95\% PI\\\midrule
+2027 & $4.23\,10^{25}$ & $[6.57\,10^{23},\ 2.72\,10^{27}]$ & $1.04\,10^{12}$ & $[4.30\,10^8,\ 2.50\,10^{15}]$\\
+2028 & $1.92\,10^{26}$ & $[2.58\,10^{24},\ 1.43\,10^{28}]$ & $1.79\,10^{12}$ & $[2.55\,10^7,\ 1.26\,10^{17}]$\\
+2029 & $8.73\,10^{26}$ & $[9.99\,10^{24},\ 7.63\,10^{28}]$ & $3.10\,10^{12}$ & $[3.00\,10^6,\ 3.21\,10^{18}]$\\
+2030 & $3.96\,10^{27}$ & $[3.81\,10^{25},\ 4.12\,10^{29}]$ & $5.37\,10^{12}$ & $[4.97\,10^5,\ 5.79\,10^{19}]$\\\bottomrule\end{tabular}
+\end{table}
+
+Nominal 95\% intervals cover 27/28 compute and 28/28 parameter backtest targets. Horizons overlap and helped select the models; these are diagnostics, not independent coverage guarantees. A two-lag Ljung--Box test gives $p=0.488$ for compute residuals and $p=0.018$ for gap-standardized parameter innovations. The latter rejects independent innovations at 5\%: the parameter interval is a stress range, not a calibrated procurement bound. Omitting partial 2026 lowers the 2030 central estimates to $2.75\,10^{27}$ FLOP and $1.68\,10^{12}$ parameters. Restricting annual medians to records disclosing both fields instead gives $5.39\,10^{27}$ and $4.77\,10^{12}$. The parameter projection under the runner-up full-history trend is just $8.39\,10^{10}$. No single capital commitment follows from these series.
+
+\subsection{Tokens: an accounting identity with a validity boundary}
+For dense autoregressive Transformers, the first-order training cost is approximately $C=6PT$ \cite{kaplan,hoffmann}; $T$ counts processed tokens, including repetitions. The approximation is not a measurement instrument for sparse experts, fine-tunes or vision samples. Since the file lacks a universal architecture label, we use a closed, non-exhaustive cohort of eleven documented base models with positive $P$ and $C$: GPT-2 (1.5B), GPT-3 175B, GPT-NeoX-20B, OPT-175B, BLOOM-176B, Chinchilla, LLaMA-65B, Llama 2-7B and -70B, Llama 3-70B and Llama 3.1-405B. The cohort is deliberately narrower than all language models.
+
+Estimated $T=C/(6P)$ ranges from $2.13\,10^{11}$ to $1.87\,10^{13}$. Within this cohort, log-scale Pearson correlations are $r(P,C)=0.824$, $r(P,T)=0.300$, and $r(C,T)=0.788$. The last two include the algebraic dependence $\log T=\log C-\log P-\log 6$ and do not independently validate a scaling law. At 70B parameters, Llama 2 and Llama 3 imply $1.93$ and $18.72$ trillion processed tokens: the roughly tenfold compute difference cannot be attributed to parameter count. The median ratio of implied tokens to reported dataset size is 1.004, yet GPT-2's ratio is 20.0. Reuse of tokens, differing corpus definitions and estimated compute can all affect this comparison; the ratio alone cannot establish an epoch count.
