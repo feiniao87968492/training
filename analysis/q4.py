@@ -8,6 +8,8 @@ from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
+from matplotlib.patches import Rectangle
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
@@ -176,6 +178,64 @@ def trend_figure(annual, forecasts):
         'interval':'pointwise 95% conditional prediction interval', 'snapshot':'2026-11-10'}, indent=2), encoding='utf-8')
 
 
+def sensitivity_figure(forecasts, diagnostics):
+    steps = np.arange(-10, 11, 5)
+    rates = diagnostics.set_index('metric').slope_latest
+    baseline = forecasts.query("scenario == 'main' and year == 2030").set_index('metric')
+    horizon = 2030 - 2026
+    rows = []
+    for metric in ('Compute', 'Parameters'):
+        rate = rates[metric]
+        level = 10 ** (baseline.at[metric, 'log_pred'] - horizon * rate)
+        for level_shift in steps:
+            for rate_shift in steps:
+                ratio = (1 + level_shift / 100) * 10 ** (horizon * rate * rate_shift / 100)
+                rows.append(dict(metric=metric, model=baseline.at[metric, 'model'], level_2026=level,
+                                 rate_dex=rate, level_shift_pct=level_shift, rate_shift_pct=rate_shift,
+                                 forecast_2030=baseline.at[metric, 'point'] * ratio, change_pct=100 * (ratio - 1),
+                                 rate_elasticity=horizon * rate * np.log(10)))
+    grid = pd.DataFrame(rows)
+    grid.to_csv(OUT/'sensitivity.csv', index=False, float_format='%.12g')
+    palette = LinearSegmentedColormap.from_list('changes', ['#802f0c', '#fdfbf6', '#004f4b'])
+    norm = TwoSlopeNorm(vmin=-55, vcenter=0, vmax=105)
+    fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.8), layout='constrained')
+    labels = [f'{shift:+d}%' if shift else '0%' for shift in steps]
+    panels = [('Compute', 'A   Training compute'), ('Parameters', 'B   Parameter count')]
+    for axis, (metric, title) in zip(axes, panels):
+        values = grid[grid.metric.eq(metric)].pivot(index='level_shift_pct', columns='rate_shift_pct',
+                                                   values='change_pct').to_numpy()
+        heatmap = axis.imshow(values, origin='lower', cmap=palette, norm=norm, aspect='auto')
+        axis.set_xticks(range(len(steps)), labels)
+        axis.set_yticks(range(len(steps)), labels)
+        axis.set_title(title, loc='left', fontsize=12, weight='bold', pad=9)
+        axis.set_xlabel('Change in annual log growth rate')
+        axis.tick_params(length=0, pad=5, labelsize=9)
+        axis.spines[:].set_visible(False)
+        for (row, column), change in np.ndenumerate(values):
+            center = steps[row] == steps[column] == 0
+            color = 'white' if norm(change) < .20 or norm(change) > .80 else '#101c24'
+            axis.text(column, row, '0.0' if center else f'{change:+.1f}', ha='center', va='center',
+                      color=color, fontsize=10, weight='bold' if center else 'normal')
+            if center:
+                axis.add_patch(Rectangle((column-.5, row-.5), 1, 1, fill=False, ec='#182b33', lw=1.4))
+    axes[0].set_ylabel('Change in 2026 level')
+    bar = fig.colorbar(heatmap, ax=axes, orientation='horizontal', aspect=48, shrink=.76, pad=.05)
+    bar.outline.set_visible(False)
+    bar.ax.set_xscale('linear')
+    bar.set_ticks([-50, -25, 0, 25, 50, 75, 100])
+    bar.ax.tick_params(labelsize=9, length=3)
+    bar.set_label('Change in the 2030 forecast (%)')
+    fig.savefig(OUT/'sensitivity.pdf', metadata={'CreationDate': None})
+    plt.close(fig)
+    (OUT/'sensitivity.meta.json').write_text(json.dumps({
+        'source': 'analysis/q4.py', 'inputs': ['forecast.csv', 'diagnostics.csv'],
+        'x': 'relative change in annual log10 growth rate (%)',
+        'y': 'relative change in 2026 level (fitted compute, observed parameters) (%)',
+        'color': 'percentage change from the selected 2030 forecast',
+        'design': 'deterministic joint perturbations, no refitting or probability weights'
+    }, indent=2), encoding='utf-8')
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     frame = load()
@@ -195,6 +255,7 @@ def main():
                         ('partial_year_holdout', pd.DataFrame(holdout_rows))]:
         table.to_csv(OUT / (name + '.csv'),index=False)
     trend_figure(annual, estimates)
+    sensitivity_figure(estimates, diagnostics)
     print(scores.to_string(index=False), diagnostics.to_string(index=False), sep='\n')
     print(estimates.loc[estimates.year.eq(2030), ['metric','scenario','point','lower','upper']].to_string(index=False))
 

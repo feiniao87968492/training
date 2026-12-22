@@ -1,0 +1,11 @@
+{
+  "source": "analysis/q4.py",
+  "inputs": [
+    "forecast.csv",
+    "diagnostics.csv"
+  ],
+  "x": "relative change in annual log10 growth rate (%)",
+  "y": "relative change in 2026 level (fitted compute, observed parameters) (%)",
+  "color": "percentage change from the selected 2030 forecast",
+  "design": "deterministic joint perturbations, no refitting or probability weights"
+}

@@ -31,5 +31,33 @@ Runner-up model & $2.27\times10^{27}$ & $-42.6\%$ & $8.39\times10^{10}$ & $-98.4
 
 For parameters, the full-history trend trails the drift model by just 0.058 dex in rolling error, yet predicts about $1/64$ as many parameters in 2030. For compute, the trend with a 2012 knot lowers the forecast by 42.6\%. Requiring joint disclosure raises the compute forecast and lowers the parameter forecast.
 
+\subsection{Joint sensitivity to starting levels and growth rates}
+\label{sec:joint-sensitivity}
+How much can a revision to the 2026 starting level offset a change in the growth rate? For each series, write the 2030 forecast as $\widehat{X}_{2030}=L\times10^{4g}$, where $L$ is the 2026 level and $g$ is annual growth in dex. For compute, $L$ is the value fitted by the 12-year trend. For parameter count, the drift model starts at the observed 2026 median.
+
+Table~\ref{tab:elasticities} compares the four inputs on a common scale. The local elasticity $\partial\ln\widehat{X}_{2030}/\partial\ln\theta$ gives the approximate percentage response to a 1\% increase in input $\theta$, holding the other input fixed. It equals $1$ for the starting level and $4g\ln 10$ for the growth rate.
+
+\begin{table}[H]\centering\small
+\caption{Sensitivity of each 2030 forecast to its two inputs. The last two columns give exact forecast changes for separate perturbations, rounded to one decimal place.}
+\label{tab:elasticities}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}\toprule
+Input & Baseline & Elasticity & Input $-10\%$ & Input $+10\%$\\\midrule
+Compute level $L_C$ & $9.32\times10^{24}$ FLOP & 1.00 & $-10.0\%$ & $+10.0\%$\\
+Compute trend $g_C$ & 0.6571 dex/year & 6.05 & $-45.4\%$ & $+83.2\%$\\
+Parameter level $L_P$ & $6.00\times10^{11}$ parameters & 1.00 & $-10.0\%$ & $+10.0\%$\\
+Parameter drift $g_P$ & 0.2379 dex/year & 2.19 & $-19.7\%$ & $+24.5\%$\\
+\bottomrule\end{tabular*}
+\end{table}
+
+For the joint check, we multiply $L$ by $1+u$ and $g$ by $1+v$. We vary each shift from $-10\%$ to $+10\%$ in steps of five percentage points. Each cell in Figure~\ref{fig:joint-sensitivity} reports $100[(1+u)10^{4gv}-1]$. This symmetric range lets us compare equal relative changes without refitting the models or assigning probabilities to the scenarios.
+
+A 5\% increase in the log growth rate almost exactly offsets a 10\% lower starting level for parameter count ($+0.4\%$). The same combination raises projected compute by 21.8\%. The compute trend has the larger elasticity because the same relative perturbation adds more dex per year to its steeper slope.
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{results/q4/sensitivity.pdf}
+\caption{Percentage change in the 2030 forecast relative to each boxed baseline. The middle row varies only the growth rate, and the middle column varies only the starting level. Both panels share a color scale.}
+\label{fig:joint-sensitivity}
+\end{figure}
+
 \subsection{Summary of robustness findings}
-Both citation associations stay positive across eras. No specification establishes open-weight compute savings at the reference scale. Cluster membership and frontier detection depend on the cohort. Given the sensitivity of both forecasts to partial 2026 data, planners should update them alongside disclosure rates when the year is complete.
+Both citation associations stay positive across eras. No specification establishes open-weight compute savings at the reference scale. Cluster membership and frontier detection depend on the cohort. Both forecasts respond more strongly to a relative change in growth than to the same change in starting level. Planners should re-estimate both rates and report disclosure coverage once 2026 is complete.
