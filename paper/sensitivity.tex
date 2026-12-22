@@ -1,0 +1,35 @@
+\section{Sensitivity and Robustness Analysis}
+\label{sec:sensitivity}
+
+\subsection{Sensitivity to sample selection}
+The citation refit has adjusted $R^2=0.219$ on 493 records. Requiring both scale measures leaves 243 records ($0.200$), while excluding only zero citations leaves 491 ($0.221$). Similar fit across these samples cannot rule out selection bias.
+
+Restricting the refit to releases after 2015 raises the already positive frontier and open-weight coefficients by 0.321 and 0.183 log units, respectively. The year coefficient changes sign ($+0.0175$ to $-0.141$), making a single time trend unreliable across eras.
+
+\subsection{Robustness of model comparisons}
+Frontier ROC-AUC falls from \QThreeAUC{} in mixed-year family folds to \QThreeTemporalAUC{} on 2023--2026 releases. Both the training period and test population change, so the forward test cannot isolate the cause.
+
+All three clustering fits select two groups. Dropping cost on the original 157 records preserves much of the partition (adjusted Rand index 0.805). Fitting the same two features on 481 records reduces agreement with the original assignments to near chance ($-0.017$) on those 157 records.
+
+At $5.63\times10^9$ parameters, all seven open/non-open compute ratios exceed one (Table~\ref{tab:q3sensitivity}). Only two 95\% intervals exclude one, for language models alone and for the sample excluding fine-tunes.
+
+\subsection{Sensitivity of long-term forecasts}
+\label{sec:forecast-sensitivity}
+We vary one choice at a time and compute $100(\hat{y}_{\mathrm{scenario}}/\hat{y}_{\mathrm{baseline}}-1)$ from unrounded forecasts in original units. The first two checks refit the selected models. The last uses the original sample and the runner-up by rolling error for each metric (Table~\ref{tab:q4bench}).
+
+\begin{table}[H]\centering\small
+\caption{Sensitivity of 2030 reported medians. Changes are relative to the baseline in Table~\ref{tab:projections}.}
+\label{tab:forecast-sensitivity}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Scenario & Compute (FLOP) & Change & Parameters & Change\\\midrule
+Baseline & $3.96\times10^{27}$ & --- & $5.37\times10^{12}$ & ---\\
+Omit partial 2026 & $2.75\times10^{27}$ & $-30.6\%$ & $1.68\times10^{12}$ & $-68.6\%$\\
+Require both fields & $5.39\times10^{27}$ & $+36.1\%$ & $4.77\times10^{12}$ & $-11.0\%$\\
+Runner-up model & $2.27\times10^{27}$ & $-42.6\%$ & $8.39\times10^{10}$ & $-98.4\%$\\
+\bottomrule\end{tabular*}
+\end{table}
+
+For parameters, the full-history trend trails the drift model by just 0.058 dex in rolling error, yet predicts about $1/64$ as many parameters in 2030. For compute, the trend with a 2012 knot lowers the forecast by 42.6\%. Requiring joint disclosure raises the compute forecast and lowers the parameter forecast.
+
+\subsection{Summary of robustness findings}
+Both citation associations stay positive across eras. No specification establishes open-weight compute savings at the reference scale. Cluster membership and frontier detection depend on the cohort. Given the sensitivity of both forecasts to partial 2026 data, planners should update them alongside disclosure rates when the year is complete.
